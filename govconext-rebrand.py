@@ -31,7 +31,9 @@ TEXT_RULES = [
     (r"https://eduid\.nl/(privacy-policy|privacy_policy|privacyverklaring|privacy)/?", PRIVACY),
     (r"https://eduid\.nl/(terms-of-use|gebruiksvoorwaarden)/?", TERMS),
     (r"https://eduid\.nl/(?=[\"'\s<]|$)", WHAT_IS),
-    # every other eduid.nl host / mail address -> govid.nl (www., mijn., help@, /help, /security)
+    # support mail address
+    (r"help@(eduid|govid)\.nl", SUPPORT_MAIL),
+    # every other eduid.nl host -> govid.nl (www., mijn., /help, /security)
     (r"eduid\.nl", "govid.nl"),
     # SURFconext servicedesk links (servicedesk-gui)
     (r"https://support\.surfconext\.nl/terms-(en|nl)", TERMS),

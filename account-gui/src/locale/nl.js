@@ -635,7 +635,7 @@ const nl = {
     "Next": "Volgende",
     "DeactivateApp": "Deactiveer",
     "SendSms": "Druk op volgende om een sms met een controlecode naar je telefoonnummer te sturen.",
-    "MaxAttempts": "Maximum aantal pogingen bereikt. Neem contact op met <a href=\"mailto:help@govid.nl\">help@govid.nl</a> voor hulp."
+    "MaxAttempts": "Maximum aantal pogingen bereikt. Neem contact op met <a href=\"mailto:ondersteuning@govroam.nl\">ondersteuning@govroam.nl</a> voor hulp."
   },
   "BackupCodes": {
     "Title": "Herstelmethode",
@@ -682,7 +682,7 @@ const nl = {
     "Info": "Je bent succesvol ingelogd bij je instelling. Vul nu je persoonlijke e-mailadres in. Dit wordt het e-maildres dat govID gebruikt.",
     "Email": "E-mailadres",
     "EmailPlaceholder": "e.g. user@gmail.com",
-    "EmailForbidden": "Het aanmaken van een govID met dit e-mailadres is niet toegestaan. Neem contact op met <a href=\"mailto:help@govid.nl\">help@govid.nl</a> als je denkt dat het e-mailadres geldig is.",
+    "EmailForbidden": "Het aanmaken van een govID met dit e-mailadres is niet toegestaan. Neem contact op met <a href=\"mailto:ondersteuning@govroam.nl\">ondersteuning@govroam.nl</a> als je denkt dat het e-mailadres geldig is.",
     "EmailInUse1": "Dit e-mailadres is al in gebruik.",
     "EmailInUse2": "Probeer een andere, of ",
     "EmailInUse3": " koppel met deze govID.",
@@ -757,7 +757,7 @@ const nl = {
     "EmailInUse1": "Dit e-mailadres is al in gebruik.",
     "EmailInUse2": "Probeer een andere, of ",
     "EmailInUse3": " log in met dit govID account.",
-    "EmailForbidden": "Het aanmaken van een govID met dit e-mailadres is niet toegestaan. Neem contact op met <a href=\"mailto:help@govid.nl\">help@govid.nl</a> als je denkt dat het e-mailadres geldig is.",
+    "EmailForbidden": "Het aanmaken van een govID met dit e-mailadres is niet toegestaan. Neem contact op met <a href=\"mailto:ondersteuning@govroam.nl\">ondersteuning@govroam.nl</a> als je denkt dat het e-mailadres geldig is.",
     "EmailNotFound1": "We konden geen govID vinden met dit e-mailadres.",
     "EmailNotFound2": "Probeer een andere, of ",
     "EmailNotFound3": "maak een nieuwe govID aan.",
@@ -1317,7 +1317,7 @@ const nl = {
     // Unused translation
     "emailInUse3": " login met dit govID account.",
     // Unused translation
-    "emailForbidden": "Het aanmaken van een govID-account met deze email is niet toegestaan, neem contact op met <a href=\"mailto:help@govid.nl\">help@govid.nl</a> als je denkt dat het e-maildomein geldig is.",
+    "emailForbidden": "Het aanmaken van een govID-account met deze email is niet toegestaan, neem contact op met <a href=\"mailto:ondersteuning@govroam.nl\">ondersteuning@govroam.nl</a> als je denkt dat het e-maildomein geldig is.",
     // Unused translation
     "emailNotFound1": "We konden geen govID vinden met deze mail.",
     // Unused translation

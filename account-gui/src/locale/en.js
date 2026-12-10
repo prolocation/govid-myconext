@@ -635,7 +635,7 @@ const en = {
     "Next": "Next",
     "DeactivateApp": "Deactivate",
     "SendSms": "Press next to send a SMS with a verification code to your phone number.",
-    "MaxAttempts": "Max attempts used. Please contact <a href=\"mailto:help@govid.nl\">help@govid.nl</a> for support"
+    "MaxAttempts": "Max attempts used. Please contact <a href=\"mailto:ondersteuning@govroam.nl\">ondersteuning@govroam.nl</a> for support"
   },
   "BackupCodes": {
     "Title": "Recovery method",
@@ -682,7 +682,7 @@ const en = {
     "Info": "You have successfully logged in at your institution. Please enter your personal email address now. This will be the email address govID uses.",
     "Email": "Email address",
     "EmailPlaceholder": "e.g. user@gmail.com",
-    "EmailForbidden": "The creation of an govID for this email address is denied. Please contact <a href=\"mailto:help@govid.nl\">help@govid.nl</a> if you think this email address is valid.",
+    "EmailForbidden": "The creation of an govID for this email address is denied. Please contact <a href=\"mailto:ondersteuning@govroam.nl\">ondersteuning@govroam.nl</a> if you think this email address is valid.",
     "EmailInUse1": "This email address is already in use.",
     "EmailInUse2": "Try another, or ",
     "EmailInUse3": " connect with this govID.",
@@ -757,7 +757,7 @@ const en = {
     "EmailInUse1": "This email is already in use.",
     "EmailInUse2": "Try another, or ",
     "EmailInUse3": " login with this govID account.",
-    "EmailForbidden": "The creation of an govID for this email address is denied. Please contact <a href=\"mailto:help@govid.nl\">help@govid.nl</a> if you think this email address is valid.",
+    "EmailForbidden": "The creation of an govID for this email address is denied. Please contact <a href=\"mailto:ondersteuning@govroam.nl\">ondersteuning@govroam.nl</a> if you think this email address is valid.",
     "EmailNotFound1": "We could not find an govID with that email address.",
     "EmailNotFound2": "Try another, or ",
     "EmailNotFound3": "create a new govID.",
@@ -1317,7 +1317,7 @@ const en = {
     // Unused translation
     "emailInUse3": " login with this govID account.",
     // Unused translation
-    "emailForbidden": "The creation of an govID account for this email-domain is denied, please contact <a href=\"mailto:help@govid.nl\">help@govid.nl</a> if you think this email-domain is valid.",
+    "emailForbidden": "The creation of an govID account for this email-domain is denied, please contact <a href=\"mailto:ondersteuning@govroam.nl\">ondersteuning@govroam.nl</a> if you think this email-domain is valid.",
     // Unused translation
     "emailNotFound1": "We could not find an govID with that email.",
     // Unused translation
