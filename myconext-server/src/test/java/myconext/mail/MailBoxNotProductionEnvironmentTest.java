@@ -28,7 +28,7 @@ public class MailBoxNotProductionEnvironmentTest extends AbstractMailBoxTest {
 
         MimeMessage mimeMessage = mailMessage();
         String subject = mimeMessage.getSubject();
-        assertEquals("[SOMETESTENVIRONMENT environment] eduID login code", subject);
+        assertEquals("[SOMETESTENVIRONMENT environment] govID login code", subject);
 
         String body = getBody(mimeMessage);
         assertTrue(body.contains(code));

@@ -62,7 +62,7 @@ public class SMSServiceImpl implements SMSService {
         body.put("encoding", "auto");
         body.put("body", format);
         body.put("route", route);
-        body.put("originator", "eduID");
+        body.put("originator", "govID");
         body.put("recipients", Collections.singletonList(mobile));
 
         HttpHeaders headers = new HttpHeaders();

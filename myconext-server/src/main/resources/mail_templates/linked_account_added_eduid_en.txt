@@ -1,6 +1,6 @@
 Hi {{name}},
 
-An account from {{institutionName}} has been linked to your eduID. If this isn't you, we suggest checking your security settings as soon as possible.
+An account from {{institutionName}} has been linked to your govID. If this isn't you, we suggest checking your security settings as soon as possible.
 
 {{mySurfConextURL}}/security
 

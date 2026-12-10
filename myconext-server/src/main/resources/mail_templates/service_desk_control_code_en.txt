@@ -4,8 +4,8 @@ Your verification code to conform your identity
 
 Hi {{name}},
 
-You just generated a verification code in eduID. With this code, you can confirm your identity at an eduID
-Service Desk. The code is valid for 14 days and can also be found in your eduID account:
+You just generated a verification code in govID. With this code, you can confirm your identity at an govID
+Service Desk. The code is valid for 14 days and can also be found in your govID account:
 {{mySURFconextURL}}.
 
 This code is intended for:
@@ -16,7 +16,7 @@ Date of birth - {{controlCode.dayOfBirth}}
 
 What’s next?
 
-Schedule an appointment with an eduID Service Desk (online or in person). During your appointment, show your
-verification code and ID. All eduID Service Desks: https://edu.nl/nd7fy
+Schedule an appointment with an govID Service Desk (online or in person). During your appointment, show your
+verification code and ID. All govID Service Desks: https://edu.nl/nd7fy
 
 {{> footer_en.txt}}

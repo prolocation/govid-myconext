@@ -26,5 +26,5 @@
 <div class="not-found">
     <h1>{I18n.t("NotFound.Title")}</h1>
     <p>{I18n.t("NotFound.Title2")}</p>
-    <Button label={I18n.t("Expired.Back")} href="https://www.eduid.nl" onClick={() => window.location.href = "https://www.eduid.nl"} />
+    <Button label={I18n.t("Expired.Back")} href="https://www.govid.nl" onClick={() => window.location.href = "https://www.govid.nl"} />
 </div>

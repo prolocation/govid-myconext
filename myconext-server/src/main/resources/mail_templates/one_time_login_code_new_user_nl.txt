@@ -4,6 +4,6 @@ Je bevestigingscode staat hieronder. Voer deze in het geopende browservenster in
 
 {{code}}
 
-Ben jij dit niet of wil je toch geen eduID? Dan kun je dit bericht negeren.
+Ben jij dit niet of wil je toch geen govID? Dan kun je dit bericht negeren.
 
 {{> footer_nl.txt}}

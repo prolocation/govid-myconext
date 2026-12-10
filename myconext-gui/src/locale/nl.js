@@ -11,7 +11,7 @@ const nl = {
   },
   "Start": {
     "Hi": "Hoi {{name}}!",
-    "Manage": "Beheer je persoonlijke gegevens, privacy en de beveiliging van je eduID."
+    "Manage": "Beheer je persoonlijke gegevens, privacy en de beveiliging van je govID."
   },
   "EnvironmentSwitcher": {
     "Button": "Omgeving",
@@ -28,7 +28,7 @@ const nl = {
   },
   "HomeView": {
     "MainText": {
-      "FirstPart": "Je eduID app",
+      "FirstPart": "Je govID app",
       "SecondPart": "is klaar voor gebruik"
     },
     "SecurityButton": "Beveiliging",
@@ -38,7 +38,7 @@ const nl = {
   },
   "ScanView": {
     "Title": "Scan de QR-code",
-    "MainText": "<strong>Zie je geen QR-code?</strong><br/>\nGa naar <a href=\"https://eduid.nl/security\" target=\"_blank\">eduid.nl/security</a> op je computer<br/>\nMaak een QR-code<br/>\nScan de code hier\n",
+    "MainText": "<strong>Zie je geen QR-code?</strong><br/>\nGa naar <a href=\"https://govid.nl/security\" target=\"_blank\">govid.nl/security</a> op je computer<br/>\nMaak een QR-code<br/>\nScan de code hier\n",
     "MainTextBoldPart": "Zie je geen QR-code?",
     "Flashlight": {
       "NotAvailable": "Zaklamp is niet beschikbaar",
@@ -47,7 +47,7 @@ const nl = {
     "Error": "Fout"
   },
   "Header": {
-    "Title": "eduID",
+    "Title": "govID",
     "Logout": "Uitloggen",
     "LogOff": "Afmelden"
   },
@@ -60,8 +60,8 @@ const nl = {
     "HighLight": "bestaande inschrijving",
     "LogoutStatus": "Sluit de browser om uit te loggen.",
     "LoginAgain": "Opnieuw inloggen",
-    "DeleteTitle": "Je eduID is verwijderd",
-    "DeleteStatus": "Sluit je browser om je eduID te verwijderen.",
+    "DeleteTitle": "Je govID is verwijderd",
+    "DeleteStatus": "Sluit je browser om je govID te verwijderen.",
     "RegisterAgain": "Opnieuw registreren"
   },
   "NotFound": {
@@ -71,16 +71,16 @@ const nl = {
   "YourVerifiedInformation": {
     "Title": "Je bevestigde gegevens",
     "Subtitle": "Dit is een overzicht van je gegevens die bevestigd zijn door onderwijs- of onderzoekinstellingen.",
-    "ExplainIcon": "Dit icoon geeft aan dat je eduID deze gegevens gebruikt.’",
+    "ExplainIcon": "Dit icoon geeft aan dat je govID deze gegevens gebruikt.’",
     "FromInstitution": "Van {{name}}",
     "AtInstitution": "Bij {{name}}",
     "ReceivedOn": "Gekregen op ",
     "ValidUntil": "Geldig tot ",
     "RemoveThisInformation": "Verwijder deze gegevens",
-    "FromYourEduID": " van jouw eduID",
+    "FromYourEduID": " van jouw govID",
     "ConfirmRemoval": {
       "Title": "Gegevens verwijderen?",
-      "Description": "Let op: deze gegevens zijn nodig om met je eduID in te loggen bij bepaalde websites. Je kunt de gegevens later opnieuw toevoegen.",
+      "Description": "Let op: deze gegevens zijn nodig om met je govID in te loggen bij bepaalde websites. Je kunt de gegevens later opnieuw toevoegen.",
       "Button": {
         "Cancel": "Nee, terug",
         "YesDelete": "Ja, verwijder"
@@ -89,7 +89,7 @@ const nl = {
   },
   "Profile": {
     "YouAreLoggedIn": "Je bent ingelogd",
-    "ManageYourAccount": "Beheer je eduID",
+    "ManageYourAccount": "Beheer je govID",
     "AccountLinkError": {
       "Title": "De URL kon niet worden opgehaald voor het koppelen van je huidige account."
     },
@@ -106,7 +106,7 @@ const nl = {
     "ProvidedBy": "aangeboden door",
     "ProvidedByYou": "Zelf ingesteld",
     "Title": "Je persoonlijke gegevens",
-    "Info": "Je persoonlijke gegevens kunnen gedeeld worden als je eduID gebruikt om in te loggen bij andere websites.",
+    "Info": "Je persoonlijke gegevens kunnen gedeeld worden als je govID gebruikt om in te loggen bij andere websites.",
     "YourIdentity": "Je identiteit",
     "Verified": "bevestigd",
     "NotVerified": "niet bevestigd",
@@ -135,7 +135,7 @@ const nl = {
     "StudentInfo": "Je hebt nog niet bewezen dat je in Nederland studeert.",
     "Prove": "Bewijs",
     "Trusted": "Koppeling met officiële partij",
-    "TrustedInfo": "Je eduID is nog niet gekoppeld aan een officiële partij.",
+    "TrustedInfo": "Je govID is nog niet gekoppeld aan een officiële partij.",
     "Link": "Koppel",
     "Institution": "Onderwijs- of onderzoeksinstelling",
     "InstitutionAt": "Door {{name}}",
@@ -164,9 +164,9 @@ const nl = {
       "AccountNotConnected": "Koppeling niet gemaakt!",
       "VerificationFailed": "Verificatie mislukt!"
     },
-    "Info": "Je eduID kon niet worden gekoppeld. Het account waarmee je zojuist bent ingelogd, is al aan een ander eduID gekoppeld: {{email}}.",
-    "InfoExternalAccountWithoutEmail": "Je eduID kon niet worden geverifïeerd. Het externe account waarmee je zojuist bent ingelogd, is al aan een ander eduID-account gekoppeld.",
-    "InfoExternalAccountWithEmail": "Je eduID kon niet worden geverifïeerd. Het externe account waarmee je zojuist bent ingelogd, is al aan een ander eduID-account gekoppeld: {{email}}",
+    "Info": "Je govID kon niet worden gekoppeld. Het account waarmee je zojuist bent ingelogd, is al aan een ander govID gekoppeld: {{email}}.",
+    "InfoExternalAccountWithoutEmail": "Je govID kon niet worden geverifïeerd. Het externe account waarmee je zojuist bent ingelogd, is al aan een ander govID-account gekoppeld.",
+    "InfoExternalAccountWithEmail": "Je govID kon niet worden geverifïeerd. Het externe account waarmee je zojuist bent ingelogd, is al aan een ander govID-account gekoppeld: {{email}}",
     "RetryButton": "Opnieuw proberen"
   },
   "Edit": {
@@ -211,7 +211,7 @@ const nl = {
         "SessionExpired": "Reden: Je sessie is verlopen."
       }
     },
-    "Description": "De volgende gegevens zijn toegevoegd aan je eduID.",
+    "Description": "De volgende gegevens zijn toegevoegd aan je govID.",
     "FullName": "Volledige naam",
     "Continue": "Doorgaan"
   },
@@ -228,9 +228,9 @@ const nl = {
     }
   },
   "DeleteAccount": {
-    "Title": "Verwijder je eduID",
-    "Disclaimer": "Let op: als je je eduID verwijdert, <strong>verlies je ook je unieke eduID-nummer</strong> dat gekoppeld is aan je e-mailadres.",
-    "LongDescription": "Wanneer je een nieuwe eduID maakt met hetzelfde e-mailadres, krijg je een nieuw eduID-nummer. Door dit nieuwe nummer zien sommige websites jou ook als nieuwe gebruiker. Goed om te weten: als je je eduID verwijdert, betekent dat niet dat alle websites die gekoppeld zijn aan je eduID ook je gegevens verwijderen.",
+    "Title": "Verwijder je govID",
+    "Disclaimer": "Let op: als je je govID verwijdert, <strong>verlies je ook je unieke govID-nummer</strong> dat gekoppeld is aan je e-mailadres.",
+    "LongDescription": "Wanneer je een nieuwe govID maakt met hetzelfde e-mailadres, krijg je een nieuw govID-nummer. Door dit nieuwe nummer zien sommige websites jou ook als nieuwe gebruiker. Goed om te weten: als je je govID verwijdert, betekent dat niet dat alle websites die gekoppeld zijn aan je govID ook je gegevens verwijderen.",
     "DeleteAccountButton": "Verwijder je account"
   },
   "OneTimePassword": {
@@ -249,11 +249,11 @@ const nl = {
     "CloseButton": "Sluiten"
   },
   "ConfirmDelete": {
-    "Title": "Weet je zeker dat je je eduID wilt verwijderen?",
+    "Title": "Weet je zeker dat je je govID wilt verwijderen?",
     "Disclaimer": "Je kunt deze actie niet ongedaan maken.",
     "TypeNameToConfirm": "Typ je voornamen en achternaam zoals die in 'Je persoonlijke gegevens' staan om verder te gaan.",
     "YourFullNameLabel": "Je volledige naam",
-    "Placeholder": "Je naam zoals opgeslagen in je eduID",
+    "Placeholder": "Je naam zoals opgeslagen in je govID",
     "Button": {
       "Cancel": "Annuleer",
       "Confirm": "Bevestigen"
@@ -263,22 +263,22 @@ const nl = {
       "Description": "De naam die je getypt had komt niet overeen met de naam in je profiel: \"{{name}}\""
     },
     "DeleteError": {
-      "Title": "Je eduID kon niet verwijderd worden"
+      "Title": "Je govID kon niet verwijderd worden"
     }
   },
   "MyAccount": {
-    "Title": "Gegevens in je eduID",
-    "AccountCreatedOn": "Je eduID is gemaakt op",
+    "Title": "Gegevens in je govID",
+    "AccountCreatedOn": "Je govID is gemaakt op",
     "AccountCreatedAt": "om",
-    "PersonalDataDisclaimer": "Alle gegevens in je eduID zijn van jou. Je kunt deze gegevens downloaden of verwijderen. Ze bevatten ook technische sleutels en referenties.",
+    "PersonalDataDisclaimer": "Alle gegevens in je govID zijn van jou. Je kunt deze gegevens downloaden of verwijderen. Ze bevatten ook technische sleutels en referenties.",
     "DownloadDataButton": "Download gegevens",
-    "DeleteAccountButton": "Verwijder je eduID",
+    "DeleteAccountButton": "Verwijder je govID",
     "DownloadSuccess": "De informatie is opgeslagen in de downloads-map.",
     "DownloadError": "Downloaden mislukt"
   },
   "Security": {
     "Title": "Beveiliging",
-    "SubTitle": "Hoe je kunt inloggen bij eduID",
+    "SubTitle": "Hoe je kunt inloggen bij govID",
     "OtherMethods": "Andere manieren",
     "AddPassword": "Wachtwoord toevoegen",
     "PasswordPlaceholder": "• • • • • • • • • •",
@@ -287,21 +287,21 @@ const nl = {
     "CredentialActivated": "{{name}}: Geactiveerd op {{date}}",
     "TwoFAKey": "Inloggen met app",
     "ProvidedBy": "Gedeeld door",
-    "NotAddedYet": "Nog niet toegevoegd aan je eduID",
+    "NotAddedYet": "Nog niet toegevoegd aan je govID",
     "NotSupported": "Niet ondersteund",
     "UseMagicLink": "Verificatie-code e-mail",
     "UseCode": "Verificatie-code e-mail",
-    "AddSecurityKeyInfo": "Je kunt een passkey toevoegen aan je eduID om in te loggen.\n Dit kan bijv. de ingebouwde sensor van je apparaat\nzijn (TouchID, FaceID) of een los hardwaretoken (YubiKey).",
+    "AddSecurityKeyInfo": "Je kunt een passkey toevoegen aan je govID om in te loggen.\n Dit kan bijv. de ingebouwde sensor van je apparaat\nzijn (TouchID, FaceID) of een los hardwaretoken (YubiKey).",
     "RememberMeInfo": "<strong>Dit apparaat wordt momenteel onthouden. Je wordt automatisch ingelogd op eduD</strong>",
-    "NoRememberMeInfo": "Als je inlogt met eduID kun je ervoor kiezen om <strong>ingelogd te blijven</strong>. Je login wordt onthouden op het apparaat dat je op dat moment gebruikt.",
+    "NoRememberMeInfo": "Als je inlogt met govID kun je ervoor kiezen om <strong>ingelogd te blijven</strong>. Je login wordt onthouden op het apparaat dat je op dat moment gebruikt.",
     "ForgetMe": "Vergeet dit apparaat",
     "Tiqr": {
       "Title": "Wil je de volgende keer sneller en veiliger inloggen?",
-      "Info": "Met de <strong>eduID app</strong> log je extra veilig in, zonder wachtwoord.",
+      "Info": "Met de <strong>govID app</strong> log je extra veilig in, zonder wachtwoord.",
       "Fetch": "Download app",
       "Deactivate": "Deactiveren",
       "BackupCodes": "Hersteloptie",
-      "App": "eduID app",
+      "App": "govID app",
       "PhoneId": "Telefoon ID",
       "APNS": "iPhone",
       "APNS_DIRECT": "iPhone",
@@ -329,7 +329,7 @@ const nl = {
       },
       "AlreadyEnrolled": {
         "Title": "Al toegevoegd aan een ander toestel",
-        "Description": "Er is al een eduID app aan deze eduID gekoppeld.\nWil je de bestaande app-koppeling verwijderen en deze app koppelen?\n"
+        "Description": "Er is al een govID app aan deze govID gekoppeld.\nWil je de bestaande app-koppeling verwijderen en deze app koppelen?\n"
       }
     }
   },
@@ -411,36 +411,36 @@ const nl = {
     }
   },
   "Account": {
-    "Title": "Je eduID account",
-    "TitleDelete": "Verwijder je eduID",
+    "Title": "Je govID account",
+    "TitleDelete": "Verwijder je govID",
     "Info": "Op deze pagina kun je je account beheren.",
     "Created": "Aangemaakt op",
     "Delete": "Verwijder je account",
     "Cancel": "Annuleer",
-    "DeleteInfo": "Let op: als je je eduID verwijdert, <strong>verlies je ook je unieke eduID-nummer</strong> dat gekoppeld is aan je e-mailadres.",
+    "DeleteInfo": "Let op: als je je govID verwijdert, <strong>verlies je ook je unieke govID-nummer</strong> dat gekoppeld is aan je e-mailadres.",
     "Data": "Download gegevens",
-    "PersonalInfo": "Druk op de knop om al je persoonlijke gegevens in je eduID te downloaden.",
+    "PersonalInfo": "Druk op de knop om al je persoonlijke gegevens in je govID te downloaden.",
     "DownloadData": "Download",
-    "DownloadDataConfirmation": "De download van je persoonlijke gegevens van je eduID-account bevat alle informatie die we over je hebben. Het bevat ook technische sleutels en referenties.",
-    "DeleteTitle": "Je eduID verwijderen",
-    "Info1": "Je kunt je eduID verwijderen wanneer je maar wilt.",
-    "Info2": "Let op: als je je eduID verwijdert, verlies je ook je unieke eduID-nummer dat gekoppeld is aan je e-mailadres. Wanneer je een nieuwe eduID maakt met hetzelfde e-mailadres, krijg je een nieuw eduID-nummer. Door dit nieuwe nummer zien sommige websites jou ook als nieuwe gebruiker.",
-    "Info3": "Goed om te weten: als je je eduID verwijdert, betekent dat niet dat alle websites die gekoppeld zijn aan je eduID ook je gegevens verwijderen.",
-    "Info4": "Sluit na afloop de browser om de verwijdering van je eduID te voltooien.",
-    "DeleteAccount": "Verwijder je eduID",
-    "DeleteAccountConfirmation": "Weet je zeker dat je je eduID wilt verwijderen?",
-    "DeleteAccountSure": "Je eduID voor altijd verwijderen?",
+    "DownloadDataConfirmation": "De download van je persoonlijke gegevens van je govID-account bevat alle informatie die we over je hebben. Het bevat ook technische sleutels en referenties.",
+    "DeleteTitle": "Je govID verwijderen",
+    "Info1": "Je kunt je govID verwijderen wanneer je maar wilt.",
+    "Info2": "Let op: als je je govID verwijdert, verlies je ook je unieke govID-nummer dat gekoppeld is aan je e-mailadres. Wanneer je een nieuwe govID maakt met hetzelfde e-mailadres, krijg je een nieuw govID-nummer. Door dit nieuwe nummer zien sommige websites jou ook als nieuwe gebruiker.",
+    "Info3": "Goed om te weten: als je je govID verwijdert, betekent dat niet dat alle websites die gekoppeld zijn aan je govID ook je gegevens verwijderen.",
+    "Info4": "Sluit na afloop de browser om de verwijdering van je govID te voltooien.",
+    "DeleteAccount": "Verwijder je govID",
+    "DeleteAccountConfirmation": "Weet je zeker dat je je govID wilt verwijderen?",
+    "DeleteAccountSure": "Je govID voor altijd verwijderen?",
     "DeleteAccountWarning": "Je kunt deze actie daarna niet meer ongedaan maken.",
-    "Proceed": "Typ 'verwijder' als je er zeker van bent dat je je eduID wil verwijderen.",
+    "Proceed": "Typ 'verwijder' als je er zeker van bent dat je je govID wil verwijderen.",
     "Name": "Je volledige naam",
     "NamePlaceholder": "Je volledige naam zoals gebruikt in je profiel"
   },
   "DataActivity": {
     "Title": "Activiteit",
-    "Info": "Wanneer je eduID gebruikt om aan te melden bij andere websites, kunnen de volgende gegevens worden gedeeld.",
+    "Info": "Wanneer je govID gebruikt om aan te melden bij andere websites, kunnen de volgende gegevens worden gedeeld.",
     "ExplainIcon": "Dit pictogram geeft aan dat de dienst toegang heeft tot je gegevens.",
-    "AppsHeader": "Diensten waarop je bent ingelogd via eduID",
-    "NoServices": "Je bent nog niet ingelogd geweest bij een dienst via eduID.",
+    "AppsHeader": "Diensten waarop je bent ingelogd via govID",
+    "NoServices": "Je bent nog niet ingelogd geweest bij een dienst via govID.",
     "Name": "Naam",
     "Add": "Nieuwe instelling koppelen",
     "Access": "Heeft toegang tot je gegevens",
@@ -449,9 +449,9 @@ const nl = {
       "Login": "Logingegevens",
       "Delete": "Verwijder deze logingegevens",
       "FirstLogin": "Eerste login: ",
-      "UniqueEduID": "eduID#: ",
+      "UniqueEduID": "govID#: ",
       "HomePage": "Homepagina",
-      "DeleteDisclaimer": "* Als je deze logingegevens verwijdert, verdwijnt deze informatie uit je eduID. Je hebt wel nog een account bij de dienst zelf. Als je dat wilt verwijderen, doe dat dan rechtstreeks bij de dienst.",
+      "DeleteDisclaimer": "* Als je deze logingegevens verwijdert, verdwijnt deze informatie uit je govID. Je hebt wel nog een account bij de dienst zelf. Als je dat wilt verwijderen, doe dat dan rechtstreeks bij de dienst.",
       "Access": "Toegangsrechten",
       "Details": "Accountgegevens",
       "Consent": "Toestemming gegeven op: ",
@@ -461,7 +461,7 @@ const nl = {
   },
   "DeleteService": {
     "Title": "Verwijder logingegevens van ",
-    "Description": "Als je deze logingegevens verwijdert, verdwijnt deze\n  informatie uit je eduID. Je hebt nog wel een account bij de\n  dienst zelf. Als je dat wilt verwijderen, doe dat dan\n  rechtstreeks bij de dienst",
+    "Description": "Als je deze logingegevens verwijdert, verdwijnt deze\n  informatie uit je govID. Je hebt nog wel een account bij de\n  dienst zelf. Als je dat wilt verwijderen, doe dat dan\n  rechtstreeks bij de dienst",
     "Button": {
       "Confirm": "Ja, verwijder",
       "Cancel": "Annuleer"
@@ -479,7 +479,7 @@ const nl = {
   },
   "Institution": {
     "Title": "Gekoppelde instelling",
-    "Info": "Deze instelling is op {{date}} om {{hours}}: {{minutes}} gekoppeld aan je eduID.",
+    "Info": "Deze instelling is op {{date}} om {{hours}}: {{minutes}} gekoppeld aan je govID.",
     "Name": "Naam van de onderwijs- of onderzoeksinstelling",
     "Eppn": "Identifier bij de instelling",
     "DisplayName": "Weergavenaam",
@@ -491,7 +491,7 @@ const nl = {
     "Deleted": "De koppeling met instelling {{name}} is verwijderd",
     "Back": "/instellingen",
     "DeleteInstitution": "Verwijder koppeling",
-    "DeleteInstitutionConfirmation": "Weet je zeker dat je de koppeling met deze instelling wilt verwijderen?<br/> <br/> Voor sommige diensten is het nodig dat je eduID gekoppeld is met een onderwijsinstelling. Daarom word je mogelijk gevraagd een instelling te koppelen als je in de toekomst zo’n dienst gebruikt."
+    "DeleteInstitutionConfirmation": "Weet je zeker dat je de koppeling met deze instelling wilt verwijderen?<br/> <br/> Voor sommige diensten is het nodig dat je govID gekoppeld is met een onderwijsinstelling. Daarom word je mogelijk gevraagd een instelling te koppelen als je in de toekomst zo’n dienst gebruikt."
   },
   "Credential": {
     "Title": "Bewerk passkey",
@@ -503,13 +503,13 @@ const nl = {
     "Updated": "Je passkey {{name}} is bewaard",
     "Back": "/weauthn",
     "DeleteCredential": "Verwijder passkey",
-    "DeleteCredentialConfirmation": "Weet je zeker dat je de passkey {{name}} wilt verwijderen? De passkey wordt verwijderd uit je eduID, maar wordt niet verwijderd uit je browser en / of van je YubiKey-apparaat."
+    "DeleteCredentialConfirmation": "Weet je zeker dat je de passkey {{name}} wilt verwijderen? De passkey wordt verwijderd uit je govID, maar wordt niet verwijderd uit je browser en / of van je YubiKey-apparaat."
   },
   "Password": {
     "AddTitle": "Voeg wachtwoord toe",
     "UpdateTitle": "Wijzig wachtwoord",
-    "AddInfo": "Wil je een wachtwoord toevoegen aan je eduID? Druk dan hieronder op <strong>Bevestigen</strong> en ontvang een e-mail met een code. Daarna kan je een wachtwoord toevoegen.",
-    "UpdateInfo": "Wil je het wachtwoord van je eduID resetten of verwijderen? Druk hieronder op <strong>Bevestigen</strong> om direct een e-mail te ontvangen met een code. Nadat je de code invult, kun je je wachtwoord opnieuw instellen of verwijderen.",
+    "AddInfo": "Wil je een wachtwoord toevoegen aan je govID? Druk dan hieronder op <strong>Bevestigen</strong> en ontvang een e-mail met een code. Daarna kan je een wachtwoord toevoegen.",
+    "UpdateInfo": "Wil je het wachtwoord van je govID resetten of verwijderen? Druk hieronder op <strong>Bevestigen</strong> om direct een e-mail te ontvangen met een code. Nadat je de code invult, kun je je wachtwoord opnieuw instellen of verwijderen.",
     "ResetTitle": "Stel je wachtwoord opnieuw in",
     "NewPassword": "Nieuw wachtwoord",
     "ConfirmPassword": "Bevestig nieuw wachtwoord",
@@ -544,14 +544,14 @@ const nl = {
     "NameRequired": "Voordat je een passkey kan toevoegen, moet je deze eerst een naam geven.",
     "Revoke": "Intrekken",
     "AddDevice": "Voeg dit apparaat toe",
-    "Info": "Een passkey is een los of ingebouwd apparaat dat strikt persoonlijk van jou is, waarmee je kunt bewijzen dat jij de eigenaar van je eduID bent. Nadat je een passkey hebt toegevoegd aan je eduID kun je deze gebruiken om mee in te loggen. Ook kun je nog steeds inloggen met een code via e-mail of wachtwoord.",
+    "Info": "Een passkey is een los of ingebouwd apparaat dat strikt persoonlijk van jou is, waarmee je kunt bewijzen dat jij de eigenaar van je govID bent. Nadat je een passkey hebt toegevoegd aan je govID kun je deze gebruiken om mee in te loggen. Ook kun je nog steeds inloggen met een code via e-mail of wachtwoord.",
     "Back": "/security",
     "SetUpdate": "Start",
     "UpdateUpdate": "Voeg deze passkey toe",
     "CredentialName": "Naam van passkey",
     "CredentialNamePlaceholder": "bijv. mijn gele Yubikey",
     "Test": "Test",
-    "TestInfo": "Druk op de <strong>test</strong>knop om een 1 van je passkeys te testen. Je wordt doorgestuurd naar het eduID-loginscherm.",
+    "TestInfo": "Druk op de <strong>test</strong>knop om een 1 van je passkeys te testen. Je wordt doorgestuurd naar het govID-loginscherm.",
     "TestFlash": "Je hebt met succes de beveiligingssleutel getest voor inloggen."
   },
   "RememberMe": {
@@ -564,7 +564,7 @@ const nl = {
     "Privacy": "Privacy",
     "Terms": "Voorwaarden",
     "Help": "Help",
-    "PoweredBy": "Powered by"
+    "PoweredBy": "Aangeboden door govroam, o.b.v. software van"
   },
   "Modal": {
     "Cancel": "Annuleer",
@@ -574,8 +574,8 @@ const nl = {
     "CreationDate": "{{date}} om {{hours}}:{{minutes}}"
   },
   "GetApp": {
-    "Header": "Download de eduID app",
-    "Info": "Download de eduID app (van SURF) in een van de app-stores",
+    "Header": "Download de govID app",
+    "Info": "Download de govID app (van SURF) in een van de app-stores",
     "Google": "https://play.google.com/store/apps/details?id=nl.eduid",
     "Apple": "https://apps.apple.com/",
     "After": "Heb je de app geïnstalleerd? Druk dan op ‘Volgende’.",
@@ -593,11 +593,11 @@ const nl = {
     "MaxAttemptsPostNoReEnter": "om een nieuwe code te ontvangen"
   },
   "EnrollApp": {
-    "Header": "Maak de installatie af in de eduID app"
+    "Header": "Maak de installatie af in de govID app"
   },
   "Recovery": {
     "Header": "Herstelmethode instellen",
-    "Info": "Lukt het niet om in te loggen op eduID via de app of e-mail? Dan kun je ook met een herstelmethode inloggen.",
+    "Info": "Lukt het niet om in te loggen op govID via de app of e-mail? Dan kun je ook met een herstelmethode inloggen.",
     "Methods": "Uit deze methodes kun je kiezen:",
     "PhoneNumber": "Voeg een hersteltelefoonnummer toe",
     "PhoneNumberInfo": "Je krijgt een sms met een code.",
@@ -612,7 +612,7 @@ const nl = {
   },
   "PhoneVerification": {
     "Header": "Telefoonnummer toevoegen",
-    "Info": "Je telefoonnummer is alleen nodig voor de veiligheid van je eduID. Zoals inloggen als je je wachtwoord bent vergeten.",
+    "Info": "Je telefoonnummer is alleen nodig voor de veiligheid van je govID. Zoals inloggen als je je wachtwoord bent vergeten.",
     "Text": "We sturen je een code om je telefoonnnummer te controleren.",
     "Verify": "Stuur code",
     "PlaceHolder": "+31 612345678",
@@ -623,32 +623,32 @@ const nl = {
   },
   "Congrats": {
     "Header": "Gelukt",
-    "Info": "Je kunt nu de eduID app gebruiken om snel in te loggen bij diensten waarvoor je eduID nodig is.",
+    "Info": "Je kunt nu de govID app gebruiken om snel in te loggen bij diensten waarvoor je govID nodig is.",
     "Next": "Verder"
   },
   "Deactivate": {
-    "TitleDelete": "Deactiveer je eduID app",
-    "Info": "Je kunt je eduID app deactiveren als je de app opnieuw wilt installeren of als je een nieuw apparaat hebt.",
+    "TitleDelete": "Deactiveer je govID app",
+    "Info": "Je kunt je govID app deactiveren als je de app opnieuw wilt installeren of als je een nieuw apparaat hebt.",
     "RecoveryCode": "Herstelcode",
-    "RecoveryCodeInfo": "Voer de <strong>herstelcode</strong> in die je tijdens het registeren van de eduID app hebt bewaard.",
+    "RecoveryCodeInfo": "Voer de <strong>herstelcode</strong> in die je tijdens het registeren van de govID app hebt bewaard.",
     "VerificationCode": "Stuur controlecode",
     "CodeIncorrect": "Verkeerde herstelcode",
     "Next": "Volgende",
     "DeactivateApp": "Deactiveer",
     "SendSms": "Druk op volgende om een sms met een controlecode naar je telefoonnummer te sturen.",
-    "MaxAttempts": "Maximum aantal pogingen bereikt. Neem contact op met <a href=\"mailto:help@eduid.nl\">help@eduid.nl</a> voor hulp."
+    "MaxAttempts": "Maximum aantal pogingen bereikt. Neem contact op met <a href=\"mailto:help@govid.nl\">help@govid.nl</a> voor hulp."
   },
   "BackupCodes": {
     "Title": "Herstelmethode",
-    "Info": "Je hebt de eduID app geïnstalleerd en geregistreerd. Wil je je herstelmethode wijzigen? Bevestig dan eerst dat jij het bent via de eduID app.",
+    "Info": "Je hebt de govID app geïnstalleerd en geregistreerd. Wil je je herstelmethode wijzigen? Bevestig dan eerst dat jij het bent via de govID app.",
     "PhoneNumber": "Mobiel nummer",
     "StartTiqrAuthentication": "Wijzig",
     "Code": "Code"
   },
   "UseApp": {
-    "Header": "Controleer je eduID app",
+    "Header": "Controleer je govID app",
     "Info": "We hebben een pushmelding naar je app gestuurd om te controleren dat jij het bent die probeert in te loggen.",
-    "Scan": "Scan deze QR-code met je eduID app",
+    "Scan": "Scan deze QR-code met je govID app",
     "NoNotification": "Geen melding?",
     "QrCodeLink": "Maak een QR-code",
     "QrCodePostfix": "en scan deze.",
@@ -656,13 +656,13 @@ const nl = {
     "OfflineLink": "Code invoeren",
     "OpenEduIDApp": "Open de app op dit apparaat",
     "Lost": "Je app kwijt?",
-    "LostLink": "Lees op <a href=\"https://eduid.nl/help\" target=\"_blank\">hoe je een nieuwe moet registreren</a>.",
+    "LostLink": "Lees op <a href=\"https://govid.nl/help\" target=\"_blank\">hoe je een nieuwe moet registreren</a>.",
     "TimeOut": "Sessie verlopen",
     "TimeOutInfoFirst": "Je sessie is verlopen. Druk op deze ",
     "TimeOutInfoLast": " om het opnieuw te proberen.",
     "TimeOutInfoLink": "link",
     "ResponseIncorrect": "De code is niet juist.",
-    "SuspendedResult": "De controle van je eduID app is mislukt. ",
+    "SuspendedResult": "De controle van je govID app is mislukt. ",
     "AccountNotSuspended": "Je kan het opnieuw proberen.",
     "AccountSuspended": "Je moet {{minutes}} {{plural}} wachten voordat je het opnieuw kan proberen.",
     "Minutes": "minuten",
@@ -670,30 +670,30 @@ const nl = {
     "ConfirmSecondFactor": "Bevestig 2e factor"
   },
   "CreateFromInstitution": {
-    "Title": "Maak een eduID van je instelling",
-    "Header": "Je staat op het punt een eduID aan te maken die wordt gekoppeld aan je account van je instelling.",
-    "AlreadyHaveAnEduID": "Heb je al een eduID-account? <a href=\"{{location}}\">Login!</a>",
-    "Info": "Als je verder gaat, wordt je gevraagd om in te loggen bij de instelling die je aan je eduID wilt koppelen. Na het inloggen kom je hier terug.",
+    "Title": "Maak een govID van je instelling",
+    "Header": "Je staat op het punt een govID aan te maken die wordt gekoppeld aan je account van je instelling.",
+    "AlreadyHaveAnEduID": "Heb je al een govID-account? <a href=\"{{location}}\">Login!</a>",
+    "Info": "Als je verder gaat, wordt je gevraagd om in te loggen bij de instelling die je aan je govID wilt koppelen. Na het inloggen kom je hier terug.",
     "StartFlow": "Start registratie",
-    "Welcome": "Je eduID is aangemaakt",
-    "WelcomeExisting": "Je eduID is gekoppeld aan je acccount van je instelling"
+    "Welcome": "Je govID is aangemaakt",
+    "WelcomeExisting": "Je govID is gekoppeld aan je acccount van je instelling"
   },
   "LinkFromInstitution": {
     "Header": "Hallo {{name}}",
-    "Info": "Je bent succesvol ingelogd bij je instelling. Vul nu je persoonlijke e-mailadres in. Dit wordt het e-maildres dat eduID gebruikt.",
+    "Info": "Je bent succesvol ingelogd bij je instelling. Vul nu je persoonlijke e-mailadres in. Dit wordt het e-maildres dat govID gebruikt.",
     "Email": "E-mailadres",
     "EmailPlaceholder": "e.g. user@gmail.com",
-    "EmailForbidden": "Het aanmaken van een eduID met dit e-mailadres is niet toegestaan. Neem contact op met <a href=\"mailto:help@eduid.nl\">help@eduid.nl</a> als je denkt dat het e-mailadres geldig is.",
+    "EmailForbidden": "Het aanmaken van een govID met dit e-mailadres is niet toegestaan. Neem contact op met <a href=\"mailto:help@govid.nl\">help@govid.nl</a> als je denkt dat het e-mailadres geldig is.",
     "EmailInUse1": "Dit e-mailadres is al in gebruik.",
     "EmailInUse2": "Probeer een andere, of ",
-    "EmailInUse3": " koppel met deze eduID.",
+    "EmailInUse3": " koppel met deze govID.",
     "InvalidEmail": "Ongeldig e-mailadres",
     "InstitutionDomainNameWarning": "Dit lijkt een school- of werkmail. Gebruik een <b>persoonlijk e-mailadres</b>, omdat dat ook blijft werken als je van school of baan verandert.",
-    "InstitutionDomainNameWarning2": "We raden je aan om je persoonlijke e-mailadres te gebruiken voor eduID.",
+    "InstitutionDomainNameWarning2": "We raden je aan om je persoonlijke e-mailadres te gebruiken voor govID.",
     "AllowedDomainNamesError": "Domeinnaam {{domain}} niet toegestaan.",
-    "AllowedDomainNamesError2": "eduID is beperkt om alleen te worden gebruikt voor toegestane domeinen.",
-    "AgreeWithTerms": "<span>Ik ga akkoord met <a tabindex='-1' href='https://eduid.nl/gebruiksvoorwaarden/' target='_blank'>de voorwaarden</a> en ik heb de <a tabindex='-1' href='https://eduid.nl/privacy/' target='_blank'>de privacyverklaring</a> gelezen.</span>",
-    "RequestEduIdButton": "Maak een eduID"
+    "AllowedDomainNamesError2": "govID is beperkt om alleen te worden gebruikt voor toegestane domeinen.",
+    "AgreeWithTerms": "<span>Ik ga akkoord met <a tabindex='-1' href='https://govroam.nl/aansluiten/voorwaarden/' target='_blank'>de voorwaarden</a> en ik heb de <a tabindex='-1' href='https://govroam.nl/stichting-govroam/privacy/' target='_blank'>de privacyverklaring</a> gelezen.</span>",
+    "RequestEduIdButton": "Maak een govID"
   },
   "PollFromInstitution": {
     "Header": "Je krijgt een e-mail van ons",
@@ -710,22 +710,22 @@ const nl = {
     "MailResend": "Controleer je inbox. We hebben je de e-mail met de link opnieuw verzonden."
   },
   "Login": {
-    "RequestHeader": "eduID aanmaken",
+    "RequestHeader": "govID aanmaken",
     "RequestSubHeader": "Vul hieronder je persoonlijke gegevens in.",
-    "RequestSuccessHeader": "Je eduID is aangemaakt",
+    "RequestSuccessHeader": "Je govID is aangemaakt",
     "RequestSuccessInfo": "We hebben je ook een bevestigingsmail gestuurd.",
     "RequestSuccessNext": "Volgende",
-    "RequestEduId": "Nog geen eduID?",
+    "RequestEduId": "Nog geen govID?",
     "RequestEduId2": "Direct aanmaken",
-    "RequestEduId3": "eduID aanmaken",
+    "RequestEduId3": "govID aanmaken",
     "LoginEduId": "Inloggen",
-    "Whatis": "Wat is eduID?",
+    "Whatis": "Wat is govID?",
     "Header": "Inloggen",
     "HeaderSubTitle": "om door te gaan naar ",
-    "Header2": "eduID aanmaken",
+    "Header2": "govID aanmaken",
     "Trust": "Vertrouw deze computer",
     "LoginOptions": "Andere manieren",
-    "LoginOptionsToolTip": "Er bestaan drie manieren om in te loggen:</br><ol><li>Je kunt een e-mail met een link ontvangen.</li><li>Je kunt een wachtwoord gebruiken. Dit moet je eerst in je eduID instellen.</li><li> Je kunt een passkey gebruiken. Dit moet je eerst in je eduID instellen.</li></ol>",
+    "LoginOptionsToolTip": "Er bestaan drie manieren om in te loggen:</br><ol><li>Je kunt een e-mail met een link ontvangen.</li><li>Je kunt een wachtwoord gebruiken. Dit moet je eerst in je govID instellen.</li><li> Je kunt een passkey gebruiken. Dit moet je eerst in je govID instellen.</li></ol>",
     "Email": "Je e-mailadres",
     "EmailPlaceholder": "bijv. naam@gmail.com",
     "PasswordPlaceholder": "Wachtwoord",
@@ -743,35 +743,35 @@ const nl = {
     "UseMagicLinkNoWebAuthn": "Gebruik magische link.",
     "UseWebAuth": "Log in in met een beveiligingssleutel",
     "UseOr": " of ",
-    "RequestEduIdButton": "eduID aanmaken",
+    "RequestEduIdButton": "govID aanmaken",
     "RememberMe": "Ingelogd blijven",
     "Password": "Je wachtwoord",
     "PasswordForgotten": "Wachtwoord vergeten of liever inloggen met link? ",
     "PasswordForgottenLink": "Ontvang een e-mail om direct in te loggen.",
     "Login": "Inloggen",
     "Create": "Aanmaken",
-    "NewTo": "Nieuw bij eduID?",
+    "NewTo": "Nieuw bij govID?",
     "CreateAccount": "Maak een account aan.",
     "UseExistingAccount": "Gebruik een bestaand account",
     "InvalidEmail": "Ongeldig e-mailadres",
     "RequiredAttribute": "{{attr}} is verplicht",
     "EmailInUse1": "Dit e-mailadres is al in gebruik.",
     "EmailInUse2": "Probeer een andere, of ",
-    "EmailInUse3": " log in met dit eduID account.",
-    "EmailForbidden": "Het aanmaken van een eduID met dit e-mailadres is niet toegestaan. Neem contact op met <a href=\"mailto:help@eduid.nl\">help@eduid.nl</a> als je denkt dat het e-mailadres geldig is.",
-    "EmailNotFound1": "We konden geen eduID vinden met dit e-mailadres.",
+    "EmailInUse3": " log in met dit govID account.",
+    "EmailForbidden": "Het aanmaken van een govID met dit e-mailadres is niet toegestaan. Neem contact op met <a href=\"mailto:help@govid.nl\">help@govid.nl</a> als je denkt dat het e-mailadres geldig is.",
+    "EmailNotFound1": "We konden geen govID vinden met dit e-mailadres.",
     "EmailNotFound2": "Probeer een andere, of ",
-    "EmailNotFound3": "maak een nieuwe eduID aan.",
+    "EmailNotFound3": "maak een nieuwe govID aan.",
     "EmailOrPasswordIncorrect": "E-mailadres of wachtwoord is niet juist",
     "InstitutionDomainNameWarning": "Dit lijkt op een e-mailadres van een instelling. Let op: als je in de toekomst niet meer studeert of werkt bij deze instelling, heb je geen toegang meer tot dit e-mailadres.",
-    "InstitutionDomainNameWarning2": "We raden je aan om je persoonlijke e-mailadres te gebruiken voor eduID.",
+    "InstitutionDomainNameWarning2": "We raden je aan om je persoonlijke e-mailadres te gebruiken voor govID.",
     "AllowedDomainNamesError": "E-mailadres {{domain}} niet toegestaan.",
-    "AllowedDomainNamesError2": "eduID is beperkt om alleen te worden gebruikt door toegestane e-mailadressen.",
+    "AllowedDomainNamesError2": "govID is beperkt om alleen te worden gebruikt door toegestane e-mailadressen.",
     "PasswordDisclaimer": "Je wachtwoord moet minimaal 15 karakters zijn. Of minimaal 8 als het een hoofdletter en een getal bevat.",
-    "AlreadyGuestAccount": "Heb je al een eduID?",
+    "AlreadyGuestAccount": "Heb je al een govID?",
     "UsePasswordLink": "Gebruik toch een wachtwoord",
     "UseWebAuthnLink": "Of gebruik een passkey",
-    "AgreeWithTerms": "<span>Ik ga akkoord met <a tabindex='-1' href='https://eduid.nl/gebruiksvoorwaarden/' target='_blank'>de voorwaarden</a> en ik heb de <a tabindex='-1' href='https://eduid.nl/privacy/' target='_blank'>de privacyverklaring</a>.gelezen</span>",
+    "AgreeWithTerms": "<span>Ik ga akkoord met <a tabindex='-1' href='https://govroam.nl/aansluiten/voorwaarden/' target='_blank'>de voorwaarden</a> en ik heb de <a tabindex='-1' href='https://govroam.nl/stichting-govroam/privacy/' target='_blank'>de privacyverklaring</a>.gelezen</span>",
     "Next": "Volgende",
     "UseOtherAccount": "Gebruik een ander account",
     "NoAppAccess": "Geen toegang tot de app?",
@@ -789,7 +789,7 @@ const nl = {
     "NoLogin": "Kun je nog niet inloggen?",
     "Learn": "Zie hoe je jouw",
     "LearnLink": "account kunt herstellen",
-    "UseApp": "Gebruik de <strong>eduID app</strong> om in te loggen met je telefoon.",
+    "UseApp": "Gebruik de <strong>govID app</strong> om in te loggen met je telefoon.",
     "UseWebAuthn": "Gebruik je <strong>passkey</strong>.",
     "UseLink": "Ontvang een <strong>link</strong> in je inbox.",
     "UsePassword": "Gebruik <strong>een wachtwoord</strong>.",
@@ -819,7 +819,7 @@ const nl = {
   },
   "Confirm": {
     "Header": "Gelukt!",
-    "Thanks": "Je eduID is geactiveerd. Ga door naar je bestemming."
+    "Thanks": "Je govID is geactiveerd. Ga door naar je bestemming."
   },
   "ConfirmStepup": {
     "Header": "Gelukt!",
@@ -829,7 +829,7 @@ const nl = {
   "Stepup": {
     "Header": "Je bent er bijna",
     "Info": "Je hoeft alleen nog het volgende doen om door te gaan naar <strong>{{name}}</strong>:",
-    "Link": "Controleer dit via SURFconext",
+    "Link": "Controleer dit via govconext",
     "LinkExternalValidation": "Controleer dit via ReadID"
   },
   "Success": {
@@ -841,7 +841,7 @@ const nl = {
     "CodeTitle": "Je code is niet geldig",
     "Info": "De link die je hebt gebruikt, is verlopen of al een keer gebruikt.",
     "CodeInfo": "De code die je hebt gebruikt, is verlopen of al een keer gebruikt.",
-    "Back": "Ga naar eduid.nl"
+    "Back": "Ga naar govid.nl"
   },
   "MaxAttempt": {
     "Title": "Maximum aantal pogingen bereikt",
@@ -849,7 +849,7 @@ const nl = {
   },
   "WebAuthn": {
     "Info": "Voeg een beveiligingssleutel toe",
-    "BrowserPrompt": "Druk op de knop hieronder om een beveiligingssleutel toe te voegen aan je eduID. Volg daarbij de instructies van je browser op.",
+    "BrowserPrompt": "Druk op de knop hieronder om een beveiligingssleutel toe te voegen aan je govID. Volg daarbij de instructies van je browser op.",
     "Start": "Start",
     "Header": "Log in met een passkey",
     "Explanation": "Er wordt een nieuw venster geopend. Volg de instructies om in te loggen.",
@@ -871,59 +871,59 @@ const nl = {
   },
   "AffiliationMissing": {
     "Header": "Account is gekoppeld, maar…",
-    "Info": "Je eduID is succesvol gekoppeld, maar de instelling die je hebt gekozen heeft niet de juiste attributen teruggegeven.",
+    "Info": "Je govID is succesvol gekoppeld, maar de instelling die je hebt gekozen heeft niet de juiste attributen teruggegeven.",
     "Proceed": "Je kan een andere instelling proberen te koppelen of doorgaan naar {{name}}.",
     "ProceedLink": "Doorgaan",
     "RetryLink": "Opnieuw proberen"
   },
   "ValidNameMissing": {
     "Header": "Account is gekoppeld, maar…",
-    "Info": "Je eduID is succesvol gekoppeld, maar de instelling die je hebt gekozen heeft niet de juiste attributen teruggegeven.",
+    "Info": "Je govID is succesvol gekoppeld, maar de instelling die je hebt gekozen heeft niet de juiste attributen teruggegeven.",
     "Proceed": "Je kan een andere instelling proberen te koppelen of doorgaan naar {{name}}.",
     "ProceedLink": "Doorgaan",
     "RetryLink": "Opnieuw proberen"
   },
   "StepUpExplanation": {
     "Info": " ",
-    "Linked_institution": "Je eduID moet gekoppeld zijn aan een officiële instelling waar je student bent.",
+    "Linked_institution": "Je govID moet gekoppeld zijn aan een officiële instelling waar je student bent.",
     "Validate_names": "Je voornaam en achternaam moeten worden bevestigd door een officiële instelling.",
     "Validate_names_external": "Je voornaam en achternaam moeten worden geverifieerd door een externe vertrouwde instelling.",
-    "Affiliation_student": "Je moet aantonen dat je student bent. Dit doe je door je eduID te koppelen aan een officiële instelling.",
-    "Profile_mfa": "Je moet inloggen met de eduID app voor multi-factor authenticatie."
+    "Affiliation_student": "Je moet aantonen dat je student bent. Dit doe je door je govID te koppelen aan een officiële instelling.",
+    "Profile_mfa": "Je moet inloggen met de govID app voor multi-factor authenticatie."
   },
   "StepUpVerification": {
     "Info": " ",
-    "Linked_institution": "Je eduID is gekoppeld aan een officiële instelling.",
+    "Linked_institution": "Je govID is gekoppeld aan een officiële instelling.",
     "Validate_names": "Je voornaam en achternaam zijn bevestigd door een officiële instelling.",
     "Validate_names_external": "Je voornaam en achternaam moeten worden geverifieerd door een externe vertrouwde instelling.",
-    "Affiliation_student": "Je hebt aangetoond dat je student bent, doordat je eduID is gekoppeld aan een officiële instelling.",
-    "Profile_mfa": "Je bent succesvol ingelogd met de eduID app met multi-factor authenticatie."
+    "Affiliation_student": "Je hebt aangetoond dat je student bent, doordat je govID is gekoppeld aan een officiële instelling.",
+    "Profile_mfa": "Je bent succesvol ingelogd met de govID app met multi-factor authenticatie."
   },
   "NudgeApp": {
-    "New": "Je eduID is aangemaakt",
+    "New": "Je govID is aangemaakt",
     "Header": "Wil je de volgende keer sneller en veiliger inloggen?",
-    "Info": "Met de <strong>eduID app</strong> log je extra veilig in, zonder wachtwoord. Het installeren van de app is zo gebeurd.",
+    "Info": "Met de <strong>govID app</strong> log je extra veilig in, zonder wachtwoord. Het installeren van de app is zo gebeurd.",
     "No": "Nee, bedankt",
     "NoLink": "/proceed",
     "Yes": "Download app",
     "YesLink": "/eduid-app"
   },
   "AppRequired": {
-    "Header": "Log in met de eduID app",
-    "Info": "Dienst <strong>{{service}}</strong> heeft een login verzocht met de eduID app om je identiteit te bevestigen.",
-    "Info2": "Met de <strong>eduID app</strong> log je extra veilig in, zonder wachtwoord. Het installeren van de app is zo gebeurd. Druk op <strong>Doorgaan</strong> voor de volgende stap.",
+    "Header": "Log in met de govID app",
+    "Info": "Dienst <strong>{{service}}</strong> heeft een login verzocht met de govID app om je identiteit te bevestigen.",
+    "Info2": "Met de <strong>govID app</strong> log je extra veilig in, zonder wachtwoord. Het installeren van de app is zo gebeurd. Druk op <strong>Doorgaan</strong> voor de volgende stap.",
     "Cancel": "/cancel",
     "No": "Ik weiger",
     "YesLink": "/proceed",
     "Yes": "Doorgaan",
-    "Warning": "We raden het af om zonder de eduID app in te loggen. De dienst {{service}} zal niet je attributen ontvangen.",
-    "WarningTitle": "Download eduID app",
-    "ConfirmLabel": "Download eduID app",
+    "Warning": "We raden het af om zonder de govID app in te loggen. De dienst {{service}} zal niet je attributen ontvangen.",
+    "WarningTitle": "Download govID app",
+    "ConfirmLabel": "Download govID app",
     "CancelLabel": "Ik weiger echt"
   },
   "SubContent": {
     "WarningTitle": "Weet je het zeker?",
-    "Warning": "De dienst waarop je inlogt heeft gevraagd om in te loggen met de eduID app. Als je op een andere manier inlogt, dan is het mogelijk dat deze dienst niet goed werkt of je geen toegang verleent.",
+    "Warning": "De dienst waarop je inlogt heeft gevraagd om in te loggen met de govID app. Als je op een andere manier inlogt, dan is het mogelijk dat deze dienst niet goed werkt of je geen toegang verleent.",
     "ConfirmLabel": "Verander manier van inloggen",
     "CancelLabel": "Login met de app"
   },
@@ -931,14 +931,14 @@ const nl = {
     "SetupBiometrics": "Biometrisch inloggen instellen",
     "Skip": "Overslaan",
     "BiometricsApproval": "Biometrische goedkeuring",
-    "BiometricsExplain": "Wil je met je biometrisch inloggen makkelijker toegang krijgen tot de eduID app?",
+    "BiometricsExplain": "Wil je met je biometrisch inloggen makkelijker toegang krijgen tot de govID app?",
     "BiometricsExplainBoldPart": "biometrie",
     "BiometricsPrompt": "Gebruik biometrisch inloggen",
     "SkipAlertTitle": "Doorgaan zonder gebruik te maken van biometrisch inloggen?",
     "SkipAlertText": "Hierdoor wordt deze functie definitief uitgeschakeld",
     "FirstPinScreenSelectTitle": "Kies een pincode",
     "PinScreenEnterTitle": "Pincode invoeren",
-    "FirstPinScreenText": "Je hebt een pincode nodig om eduID te kunnen gebruiken",
+    "FirstPinScreenText": "Je hebt een pincode nodig om govID te kunnen gebruiken",
     "SecondPinScreenSelectTitle": "Herhaal je pincode",
     "SecondPinScreenText": "Voer je pincode nog een keer in",
     "VerifyPinScreenText": "Voer je pincode in en druk op OK",
@@ -957,7 +957,7 @@ const nl = {
     "EnterSixDigitCode": "Voer de sms-code in die hebt ontvangen. Deze bestaat uit 6 cijfers.",
     "SixDigitCode": "zescijferige",
     "Authenticate": "Authenticeren",
-    "AuthenticateForUseTitle": "Voer je pincode in om met eduID te bewijzen wie je bent"
+    "AuthenticateForUseTitle": "Voer je pincode in om met govID te bewijzen wie je bent"
   },
   "Generic": {
     "RequestError": {
@@ -967,13 +967,13 @@ const nl = {
     }
   },
   "WelcomeToApp": {
-    "Title": "Welkom! Je kunt de eduID app gebruiken voor",
+    "Title": "Welkom! Je kunt de govID app gebruiken voor",
     "Quickly": {
       "Text": "bij diensten in het onderwijs",
       "Highlight": "Snel inloggen"
     },
     "ViewWhat": {
-      "Text": "die je eduID met deze diensten deelt",
+      "Text": "die je govID met deze diensten deelt",
       "Highlight": "Je gegevens beheren"
     },
     "VerifyYour": {
@@ -982,18 +982,18 @@ const nl = {
     },
     "GotItButton": "Ok, ik snap het",
     "ReturnBrowserTitle": "Ga terug naar je webbrowser",
-    "ReturnBrowserText": "Ga verder in je browser om de koppeling van deze app met je eduID af te maken"
+    "ReturnBrowserText": "Ga verder in je browser om de koppeling van deze app met je govID af te maken"
   },
   "CreateEduID": {
     "ErrorCreateFailed": {
-      "Title": "Je eduID aanmaken is niet gelukt",
+      "Title": "Je govID aanmaken is niet gelukt",
       "Message": "Er ging iets mis bij het aanmaken van je account. Probeer het opnieuw."
     },
     "LandingPage": {
       "MainText": "Bewijs wie je bent in het veld van onderwijs en onderzoek",
       "SignInButton": "Inloggen",
       "ScanQrButton": "QR-code scannen",
-      "NoEduIdButton": "Ik heb nog geen eduID"
+      "NoEduIdButton": "Ik heb nog geen govID"
     },
     "FirstTimeDialog": {
       "MainTextPoint1": "Je volledige naam, bevestigd door een officiële partij",
@@ -1001,15 +1001,15 @@ const nl = {
       "MainTextPoint3": "Je huidige instelling"
     },
     "Explanation": {
-      "MainTitleLabel": "Heb je nog geen eduID?",
-      "MainExplanationText": "eduID is een account om te bewijzen wie je bent aan Nederlandse onderwijs- en onderzoekinstellingen. Het is van jou en dus niet van de instellingen zelf.\n\n\n• Log in bij verschillende diensten die zijn aangeloten bij SURFconext.\n• Je kunt een eduID ook al aanmaken als je nog geen account bij een onderwijsinstelling hebt.\n• eduID is je hele leven geldig. Ook nadat je afstudeert.\n",
-      "CreateEduidButton": "Maak een nieuw eduID aan"
+      "MainTitleLabel": "Heb je nog geen govID?",
+      "MainExplanationText": "govID is een account om te bewijzen wie je bent aan Nederlandse onderwijs- en onderzoekinstellingen. Het is van jou en dus niet van de instellingen zelf.\n\n\n• Log in bij verschillende diensten die zijn aangeloten bij govconext.\n• Je kunt een govID ook al aanmaken als je nog geen account bij een onderwijsinstelling hebt.\n• govID is je hele leven geldig. Ook nadat je afstudeert.\n",
+      "CreateEduidButton": "Maak een nieuw govID aan"
     },
     "Create": {
-      "MainTitleLabel": "eduID aanmaken"
+      "MainTitleLabel": "govID aanmaken"
     },
     "Created": {
-      "MainTitleLabel": "Je eduID is gemaakt!",
+      "MainTitleLabel": "Je govID is gemaakt!",
       "MainText": "Je hoeft alleen nog een pincode in te stellen om de app veilig te gebruiken. Tip: voeg ook een telefoonnummer toe voor het geval je de code vergeet."
     },
     "EnterPersonalInfo": {
@@ -1020,14 +1020,14 @@ const nl = {
     "EnterPhoneNumber": {
       "PhoneFieldTitle": "Vul je telefoonnummer in",
       "PhoneFieldPlaceholder": "0612345678",
-      "MainText": "Lukt het niet om in te loggen in eduID via de app of e-mail? Dan kun je ook met een sms-code inloggen.\n\nWelk telefoonnummer wil je hiervoor gebruiken?\n",
+      "MainText": "Lukt het niet om in te loggen in govID via de app of e-mail? Dan kun je ook met een sms-code inloggen.\n\nWelk telefoonnummer wil je hiervoor gebruiken?\n",
       "BoldRange": "38",
       "VerifyPhoneNumber": "Stuur sms-code"
     },
     "AddInstitution": {
       "MainTitle": "Je onderwijsinstelling is succesvol gekoppeld",
       "MainTitleBoldPart": "Je onderwijsinstelling",
-      "MainText": "De volgende gegevens zijn aan je eduID toegevoegd en kun je nu delen met andere diensten:"
+      "MainText": "De volgende gegevens zijn aan je govID toegevoegd en kun je nu delen met andere diensten:"
     }
   },
   "RegEXError": {
@@ -1063,7 +1063,7 @@ const nl = {
     },
     "EmailInUse": {
       "Title": "E-mailadres al in gebruik",
-      "Description": "Er is al een eduID gekoppeld aan dit e-mailadres"
+      "Description": "Er is al een govID gekoppeld aan dit e-mailadres"
     },
     "ForbiddenDomainTitle": "Verboden domein",
     "ForbiddenDomainText": "Het door jou opgegeven e-mailadres mag niet worden gebruikt",
@@ -1082,7 +1082,7 @@ const nl = {
       "Description": "Account kan niet verwijderd worden",
       "NameMismatchDescription": "De getypte naam is niet dezelfde als de naam die bekend is bij ons"
     },
-    "AccountCreateError": "Kan geen eduid-account maken voor e-mail {{email}}.",
+    "AccountCreateError": "Kan geen govID-account maken voor e-mail {{email}}.",
     "EmailDomainForbidden": {
       "Title": "E-maildomein is verboden",
       "Description": "Het e-maildomein gebruikt in {{email}} is niet toegestaan."
@@ -1113,12 +1113,12 @@ const nl = {
   },
   "VerifyIdentity": {
     "TitleHasInternalLink": "Voeg een instelling toe",
-    "SubtitleHasInternalLink": "Door een onderwijs- of onderzoeksinstelling toe te voegen, bewijs je aan eduID dat je een student of medewerker bent van die instelling.",
+    "SubtitleHasInternalLink": "Door een onderwijs- of onderzoeksinstelling toe te voegen, bewijs je aan govID dat je een student of medewerker bent van die instelling.",
     "Title": {
       "FirstLine": "Bevestig wie je bent",
       "SecondLine": "Snel en eenvoudig"
     },
-    "Subtitle": "Kies een manier om te bewijzen wie je bent. Daarna worden je voornaam, achternaam en eventueel geboortedatum aan je eduID toegevoegd.",
+    "Subtitle": "Kies een manier om te bewijzen wie je bent. Daarna worden je voornaam, achternaam en eventueel geboortedatum aan je govID toegevoegd.",
     "VerifyViaDutchInstitution": {
       "Title": "<strong>Heb je</strong> een account bij een Nederlands school of onderzoeksinstelling?",
       "TitleHasInternalLink": "Voeg je instelling toe door in te loggen",
@@ -1139,7 +1139,7 @@ const nl = {
     "VisitSupport": {
       "Full": "Kun je deze manieren niet gebruiken? Bezoek dan onze Hulp-pagina.",
       "HighlightedPart": "Hulp-pagina",
-      "Link": "https://eduid.nl/help/"
+      "Link": "https://govid.nl/help/"
     }
   },
   "SelectYourBank": {
@@ -1157,8 +1157,8 @@ const nl = {
   },
   "LinkingSuccess": {
     "Title": "Je persoonlijke gegevens",
-    "Subtitle": "De volgende gegevens zijn toegevoegd aan je eduID en kunnen nu worden gedeeld.",
-    "SubtitlePreferInstitution": "We hebben ook nieuwe gegevens gekregen. Wil je deze gebruiken voor je eduID?",
+    "Subtitle": "De volgende gegevens zijn toegevoegd aan je govID en kunnen nu worden gedeeld.",
+    "SubtitlePreferInstitution": "We hebben ook nieuwe gegevens gekregen. Wil je deze gebruiken voor je govID?",
     "Button": {
       "Continue": "Ga door",
       "YesPlease": "Ja, graag",
@@ -1182,12 +1182,12 @@ const nl = {
   },
   "ServiceDesk": {
     "ConfirmIdentityHeader": "Bevestig wie je bent met je identiteitsbewijs",
-    "ConfirmIdentity": "Je kunt je identiteit ook bevestigen via een van onze eduID Service Desks.",
+    "ConfirmIdentity": "Je kunt je identiteit ook bevestigen via een van onze govID Service Desks.",
     "StepsHeader": "Volg deze stappen:",
     "Step1": "Vul je volledige naam in zoals die op je identiteitsbewijs staat (voornamen en achternaam).",
     "Step2": "Genereer een persoonlijke controlecode.",
-    "Step3": "Laat je controlecode en identiteitsbewijs zien aan een eduID Service Desk. Die bevestigt zo je identiteit.",
-    "RedirectWarning": "We sturen je door naar een andere website om je naam in te vullen. Je kunt daarna nog niet gelijk inloggen bij <strong>{{service}}</strong>, maar je moet eerst contact opnemen met een eduID Service Desk.",
+    "Step3": "Laat je controlecode en identiteitsbewijs zien aan een govID Service Desk. Die bevestigt zo je identiteit.",
+    "RedirectWarning": "We sturen je door naar een andere website om je naam in te vullen. Je kunt daarna nog niet gelijk inloggen bij <strong>{{service}}</strong>, maar je moet eerst contact opnemen met een govID Service Desk.",
     "AcceptedIds": "Geldige identiteitsbewijzen:",
     "Passports": "paspoorten",
     "Eea": "EEA<sup>*</sup> ID-kaarten",
@@ -1214,14 +1214,14 @@ const nl = {
       "TypoPrefix": "Typfout gemaakt? ",
       "TypoLink": "Pas gegevens aan",
       "Todo": "Wat moet je nu doen?",
-      "TodoDetails": "Maak een afspraak met een eduID Service Desk (digitaal of op locatie). Laat tijdens je afspraak je controlecode en identiteisbewijs zien.",
-      "ServiceDesks": "Bekijk eduID Service Desks",
-      "ServiceDesksLocations": "https://eduID.nl/servicedesk",
+      "TodoDetails": "Maak een afspraak met een govID Service Desk (digitaal of op locatie). Laat tijdens je afspraak je controlecode en identiteisbewijs zien.",
+      "ServiceDesks": "Bekijk govID Service Desks",
+      "ServiceDesksLocations": "https://govID.nl/servicedesk",
       "Back": "Terug naar overzicht",
       "Rethink": "Wil je toch op een andere manier bewijzen wie je bent? Verwijder dan eerst je controlecode.",
       "DeleteControlCode": "Verwijder controlecode",
       "DeletedControlCode": "Verificatie-code verwijderd",
-      "Banner": "Bevestig je identiteit bij een eduID Service Desk. Dit doe je door je identiteitsbewijs en controlecode te laten zien.",
+      "Banner": "Bevestig je identiteit bij een govID Service Desk. Dit doe je door je identiteitsbewijs en controlecode te laten zien.",
       "ShowCode": "Toon code",
       "ValidityCode": "Je code is nog geldig voor {{nbr}} dagen.",
       "CantUse": "Ik kan geen van bovenstaande manieren gebruiken"
@@ -1259,12 +1259,12 @@ const nl = {
   },
   "start": {
     "hi": "Hallo {{name}}!",
-    "manage": "Beheer je persoonlijke informatie, je privacy, en de beveiliging van je eduID account.",
+    "manage": "Beheer je persoonlijke informatie, je privacy, en de beveiliging van je govID account.",
     "app": {
       "title": "Studeer je in NL? Koppel je instelling!",
       "infoBold": "Als je studeert in Nederland ",
-      "infoPart": "en je wilt eduID gebruiken om in te loggen op onderwijsapplicaties, dan willen we zekerheid over je identiteit.",
-      "requirements": "Daarvoor kan je de volgende informatie toevoegen aan de eduID account",
+      "infoPart": "en je wilt govID gebruiken om in te loggen op onderwijsapplicaties, dan willen we zekerheid over je identiteit.",
+      "requirements": "Daarvoor kan je de volgende informatie toevoegen aan de govID account",
       "validatedName": "Validatie van je volledige naam bij een instelling",
       "proofStudent": "Bewijs dat je een student bent",
       "institution": "Je huidige instelling",
@@ -1272,15 +1272,15 @@ const nl = {
     }
   },
   "header": {
-    "title": "eduID",
+    "title": "govID",
     "logout": "Uitloggen"
   },
   "landing": {
     "logoutTitle": "Je bent uitgelogd",
     "logoutStatus": "Om het uitlogproces te voltooien, moet je de browser nu afsluiten.",
     "loginAgain": "Opnieuw inloggen",
-    "deleteTitle": "Jouw eduID is verwijderd",
-    "deleteStatus": "Om het verwijderen van je eduID te voltooien, moet je jouw browser nu afsluiten.",
+    "deleteTitle": "Jouw govID is verwijderd",
+    "deleteStatus": "Om het verwijderen van je govID te voltooien, moet je jouw browser nu afsluiten.",
     "registerAgain": "Opnieuw registreren",
     "rateLimitTitle": "Te veel mislukte pogingen"
   },
@@ -1290,7 +1290,7 @@ const nl = {
   },
   "profile": {
     "title": "Jouw persoonlijke info",
-    "info": "Wanneer je eduID gebruikt om in te loggen op andere websites, kan jouw persoonlijke informatie worden gedeeld.",
+    "info": "Wanneer je govID gebruikt om in te loggen op andere websites, kan jouw persoonlijke informatie worden gedeeld.",
     "verifiedInformation": "Je geverifïeerde informatie",
     "verifiedInformationInfo": "Dit is een overzicht van de geverifïeerde informatie die we hebben ontvangen van betrouwbare bronnen.",
     "defaultPreferred": "Dit pictogram geeft aan dat deze informatie standaard wordt gebruikt voor 'je persoonlijke informatie'.",
@@ -1299,7 +1299,7 @@ const nl = {
     "validUntilDate": "Geldig tot <strong>{{date}}</strong>",
     "validUntilDateInfo": "Geldig tot <strong>{{date}}</strong> en de rol zelf is geldig tot {{rolDate}}",
     "removeLinkPrefix": "Verwijder deze informatie",
-    "removeLinkPostfix": " uit je eduID",
+    "removeLinkPostfix": " uit je govID",
     "banner": "Voor sommige applicaties moeten je gegevens zijn gevalideerd door een vertrouwde partij.",
     "expiredBanner": "De verificatie van je identiteit is verlopen, verifïeer deze opnieuw.",
     "verifyNow": "Start verificatie",
@@ -1321,13 +1321,13 @@ const nl = {
     // Unused translation
     "addInstitution": "Voeg een organisatie toe",
     // Unused translation
-    "addInstitutionInfo": "Door een organisatie toe te voegen, bewijs je dat je een student of medewerker bent van die organisatie. Dit verifïeert ook je eduID.",
+    "addInstitutionInfo": "Door een organisatie toe te voegen, bewijs je dat je een student of medewerker bent van die organisatie. Dit verifïeert ook je govID.",
     // Unused translation
     "addInstitutionAction": "Voeg je organisatie toe door in te loggen",
     // Unused translation
-    "proceedConext": "Voeg dit toe via SURFconext",
+    "proceedConext": "Voeg dit toe via govconext",
     // Unused translation
-    "proceedVerify": "Voeg dit toe via SURFconext of een andere Identity Provider",
+    "proceedVerify": "Voeg dit toe via govconext of een andere Identity Provider",
     // Unused translation
     "validated": "Gevalideerde informatie",
     // Unused translation
@@ -1345,7 +1345,7 @@ const nl = {
     // Unused translation
     "trusted": "Koppeling met vertrouwde partij",
     // Unused translation
-    "trustedInfo": "Je eduID account is nog niet gekoppeld aan een vertrouwde partij.",
+    "trustedInfo": "Je govID account is nog niet gekoppeld aan een vertrouwde partij.",
     // Unused translation
     "link": "Koppel",
     // Unused translation
@@ -1384,7 +1384,7 @@ const nl = {
     // Unused translation
     "preferInstitution": "Verifieer je instelling",
     // Unused translation
-    "preferredInstitutionInfo": "We hebben ook nieuwe informatie gekregen. Wil je deze gebruiken voor je eduID?",
+    "preferredInstitutionInfo": "We hebben ook nieuwe informatie gekregen. Wil je deze gebruiken voor je govID?",
     // Unused translation
     "personalInfo": "Je persoonlijke informatie",
     "preferred": "{{name}} is nu de bron van je persoonsinformatie",
@@ -1392,9 +1392,9 @@ const nl = {
     // Unused translation
     "newInstitutionTitle": "is succesvol benaderd",
     // Unused translation
-    "newInstitutionInfo": "De volgende informatie is toegevoegd aan jouw eduID account en kan nu worden gedeeld.",
+    "newInstitutionInfo": "De volgende informatie is toegevoegd aan jouw govID account en kan nu worden gedeeld.",
     // Unused translation
-    "newInstitutionInfoAttributes": "We hebben de volgende informatie ontvangen wat we gaan gebruiken voor je eduID.",
+    "newInstitutionInfoAttributes": "We hebben de volgende informatie ontvangen wat we gaan gebruiken voor je govID.",
     // Unused translation
     "ok": "Ga door",
     "yes": "Ja, graag",
@@ -1407,24 +1407,24 @@ const nl = {
   },
   "eppnAlreadyLinked": {
     "header": "Koppeling niet gemaakt!",
-    "info": "Je eduID kon niet worden gekoppeld. Het vertrouwde account waarmee je zojuist bent ingelogd, is al aan een ander eduID-account gekoppeld: {{email}}.",
-    "infoNew": "Je kan geen eduID account aanvragen met het vertrouwde account waarmee je zojuist bent ingelogd. Dit instellings-account is al gekoppeld met aan een ander eduID account: {{email}}.",
+    "info": "Je govID kon niet worden gekoppeld. Het vertrouwde account waarmee je zojuist bent ingelogd, is al aan een ander govID-account gekoppeld: {{email}}.",
+    "infoNew": "Je kan geen govID account aanvragen met het vertrouwde account waarmee je zojuist bent ingelogd. Dit instellings-account is al gekoppeld met aan een ander govID account: {{email}}.",
     "retryLink": "Opnieuw proberen"
   },
   "attributeMissing": {
     "header": "Koppeling niet gemaakt!",
-    "info": "Je eduID kon niet worden gekoppeld. Het vertrouwde account waarmee je zojuist bent ingelogd, heeft geen EPPN vrijgegeven.",
-    "infoNew": "Je kan geen eduID account aanvragen met het vertrouwde account waarmee je zojuist bent ingelogd. Dit instellings-account heeft geen EPPN vrijgegeven.",
+    "info": "Je govID kon niet worden gekoppeld. Het vertrouwde account waarmee je zojuist bent ingelogd, heeft geen EPPN vrijgegeven.",
+    "infoNew": "Je kan geen govID account aanvragen met het vertrouwde account waarmee je zojuist bent ingelogd. Dit instellings-account heeft geen EPPN vrijgegeven.",
     "retryLink": "Opnieuw proberen"
   },
   "subjectAlreadyLinked": {
     "header": "Verificatie mislukt!",
-    "info": "Je eduID kon niet worden geverifïeerd. Het externe account waarmee je zojuist bent ingelogd, is al aan een ander eduID-account gekoppeld.",
+    "info": "Je govID kon niet worden geverifïeerd. Het externe account waarmee je zojuist bent ingelogd, is al aan een ander govID-account gekoppeld.",
     "retryLink": "Opnieuw proberen"
   },
   "externalAccountLinkedError": {
     "header": "Verificatie mislukt niet gemaakt!",
-    "info": "Je eduID kon niet worden geverifïeerd. De vertrouwde partij die je hebt gekozen heeft een fout teruggemeld.",
+    "info": "Je govID kon niet worden geverifïeerd. De vertrouwde partij die je hebt gekozen heeft een fout teruggemeld.",
     "retryLink": "Opnieuw proberen"
   },
   "edit": {
@@ -1455,11 +1455,11 @@ const nl = {
   },
   "security": {
     "title": "Beveiliging",
-    "subTitle": "Instellingen en aanbevelingen om je te helpen je eduID-account veilig te houden.",
-    "banner": "Blijf veilig. Voeg meer veiligheid toe aan je eduID-account. Kies één van de aanbevolen beveiligingsmethoden.",
+    "subTitle": "Instellingen en aanbevelingen om je te helpen je govID-account veilig te houden.",
+    "banner": "Blijf veilig. Voeg meer veiligheid toe aan je govID-account. Kies één van de aanbevolen beveiligingsmethoden.",
     "otherMethods": "Andere methoden",
     "recommendedOptions": "Aanbevolen methoden",
-    "currentSignInOptions": "Hoe je nu kunt inloggen met eduID",
+    "currentSignInOptions": "Hoe je nu kunt inloggen met govID",
     "usePassword": "Wachtwoord",
     "usePublicKey": "Beveiligingssleutel",
     "notSet": "Niet ingesteld",
@@ -1471,13 +1471,13 @@ const nl = {
     "test": "Test",
     "securityKeys": "Je passkeys",
     "addSecurityKey": "Passkey toevoegen",
-    "addSecurityKeyInfo": "Je kunt een passkey toevoegen aan je eduID account waarmee je kunt inloggen. Dit kan bijv. de ingebouwde sensor van je apparaat zijn (TouchID, FaceID) of een los hardwaretoken (YubiKey).",
+    "addSecurityKeyInfo": "Je kunt een passkey toevoegen aan je govID account waarmee je kunt inloggen. Dit kan bijv. de ingebouwde sensor van je apparaat zijn (TouchID, FaceID) of een los hardwaretoken (YubiKey).",
     "settings": "Instellingen voor inloggen",
     "rememberMeInfo": "<strong> Dit apparaat wordt momenteel onthouden. Je wordt automatisch ingelogd op eduD </strong>",
-    "noRememberMeInfo": "Als je inlogt met eduID kun je ervoor kiezen om <strong>ingelogd te blijven</strong>. Dan wordt jouw login op het apparaat dat je op dat moment gebruikt onthouden.",
+    "noRememberMeInfo": "Als je inlogt met govID kun je ervoor kiezen om <strong>ingelogd te blijven</strong>. Dan wordt jouw login op het apparaat dat je op dat moment gebruikt onthouden.",
     "forgetMe": "Vergeet dit apparaat",
     "options": {
-      "app": "eduID mobile app",
+      "app": "govID mobile app",
       "password": "Password",
       "passwordAdd": "Voeg een wachtwoord toe",
       "passkey": "Passkey",
@@ -1485,10 +1485,10 @@ const nl = {
     },
     "tiqr": {
       "title": "Wil je de volgende keer sneller en veiliger inloggen?",
-      "info": "Download de <strong>eduID app</strong> en log veilig in zonder wachtwoord of toegang tot je e-mail.",
+      "info": "Download de <strong>govID app</strong> en log veilig in zonder wachtwoord of toegang tot je e-mail.",
       "fetch": "Nu installeren",
-      "deactivate": "Deactiveer je eduID mobiele app",
-      "app": "eduID app",
+      "deactivate": "Deactiveer je govID mobiele app",
+      "app": "govID app",
       "backupCodes": "Herstelopties",
       "phoneId": "Telefoon ID",
       "APNS": "iPhone",
@@ -1527,24 +1527,24 @@ const nl = {
     }
   },
   "account": {
-    "title": "Je eduID account",
-    "titleDelete": "Verwijder je eduID account",
+    "title": "Je govID account",
+    "titleDelete": "Verwijder je govID account",
     "info": "Op deze pagina kun je je account beheren.",
     "created": "Aangemaakt op",
     "delete": "Verwijder mijn account",
     "cancel": "Annuleer",
-    "deleteInfo": "Ga voorzichtig te werk, want je verliest de unieke eduID ID's die momenteel aan je e-mailadres zijn gekoppeld.",
+    "deleteInfo": "Ga voorzichtig te werk, want je verliest de unieke govID ID's die momenteel aan je e-mailadres zijn gekoppeld.",
     "data": "Download je data",
     "downloadData": "Download",
-    "downloadDataConfirmation": "De download van je persoonlijke gegevens van je eduID-account bevat alle informatie die we over je  hebben. Het bevat ook technische sleutels en referenties.",
-    "personalInfo": "Klik op de onderstaande knop om al je persoonlijke gegevens uit je eduID account te downloaden.",
-    "deleteTitle": "Je eduID account verwijderen",
-    "info1": "Je kunt je eduID account verwijderen wanneer je maar wilt.",
-    "info2": "Let op, je verliest de unieke eduID's die aan je e-mailadres zijn gekoppeld. Wanneer je je opnieuw registreert voor eduID met hetzelfde e-mailadres, krijg je nieuwe eduID's. Sommige applicaties gebruiken deze eduID's om je te herkennen, dus voor die applicaties word je dan gezien als een nieuwe gebruiker. ",
-    "info3": "Houd er rekening mee dat het verwijderen van je eduID niet betekent dat alle applicaties die je met je eduID hebt gebruikt, ook je gegevens zullen verwijderen.",
-    "info4": "Om het verwijderen van je eduID volledig te voltooien, moet je nadat je account is verwijderd je browser afsluiten.",
-    "deleteAccount": "Verwijder mijn eduID",
-    "deleteAccountConfirmation": "Weet je zeker dat je je eduID wilt verwijderen?",
+    "downloadDataConfirmation": "De download van je persoonlijke gegevens van je govID-account bevat alle informatie die we over je  hebben. Het bevat ook technische sleutels en referenties.",
+    "personalInfo": "Klik op de onderstaande knop om al je persoonlijke gegevens uit je govID account te downloaden.",
+    "deleteTitle": "Je govID account verwijderen",
+    "info1": "Je kunt je govID account verwijderen wanneer je maar wilt.",
+    "info2": "Let op, je verliest de unieke govID's die aan je e-mailadres zijn gekoppeld. Wanneer je je opnieuw registreert voor govID met hetzelfde e-mailadres, krijg je nieuwe govID's. Sommige applicaties gebruiken deze govID's om je te herkennen, dus voor die applicaties word je dan gezien als een nieuwe gebruiker. ",
+    "info3": "Houd er rekening mee dat het verwijderen van je govID niet betekent dat alle applicaties die je met je govID hebt gebruikt, ook je gegevens zullen verwijderen.",
+    "info4": "Om het verwijderen van je govID volledig te voltooien, moet je nadat je account is verwijderd je browser afsluiten.",
+    "deleteAccount": "Verwijder mijn govID",
+    "deleteAccountConfirmation": "Weet je zeker dat je je govID wilt verwijderen?",
     "deleteAccountSure": "Je account voor alle eeuwigheid verwijderen?",
     "deleteAccountWarning": "Er is geen manier om deze actie ongedaan te maken.",
     "proceed": "Als je wilt doorgaan, typ dan het woord 'Verwijder' ter bevestiging.",
@@ -1555,9 +1555,9 @@ const nl = {
   },
   "dataActivity": {
     "title": "Gebruikte applicaties",
-    "info": "Elke applicatie waarvoor je eduID gebruikt ontvangt persoonsgegevens vanuit jouw eduID account. Denk hierbij aan je naam, e-mailadres of aan een uniek eduID waarmee de applicatie jou kan herkennen.",
-    "explanation": "Applicaties waarop je bent ingelogd met eduID.",
-    "noServices": "Je bent nog niet ingelogd geweest op een applicatie met eduID.",
+    "info": "Elke applicatie waarvoor je govID gebruikt ontvangt persoonsgegevens vanuit jouw govID account. Denk hierbij aan je naam, e-mailadres of aan een uniek govID waarmee de applicatie jou kan herkennen.",
+    "explanation": "Applicaties waarop je bent ingelogd met govID.",
+    "noServices": "Je bent nog niet ingelogd geweest op een applicatie met govID.",
     "name": "Naam",
     "add": "Nieuwe instelling koppelen",
     "access": "Heeft toegang tot je data",
@@ -1566,9 +1566,9 @@ const nl = {
       "delete": "Verwijder logingegevens",
       "first": "Eerste login",
       "last": "Last login",
-      "eduID": "Uniek eduID",
+      "eduID": "Uniek govID",
       "homePage": "Home pagina",
-      "deleteDisclaimer": "Als je deze logingegevens verwijdert, verwijdert eduID deze informatie uit je eduID account. Je hebt nog een account bij de applicatie zelf. Als je dat wilt laten verwijderen, doe dat dan rechtstreeks bij de applicatie.",
+      "deleteDisclaimer": "Als je deze logingegevens verwijdert, verwijdert govID deze informatie uit je govID account. Je hebt nog een account bij de applicatie zelf. Als je dat wilt laten verwijderen, doe dat dan rechtstreeks bij de applicatie.",
       "access": "Toegangsrechten",
       "details": "Accountgegevens",
       "consent": "Datum toestemming",
@@ -1579,12 +1579,12 @@ const nl = {
     "deleteServiceConfirmation": "Weet je zeker dat je de koppeling met applicatie {{name}} wilt verwijderen? <br/> <br/> Deze applicatie herkent je wellicht niet meer de volgende keer dat je inlogt en je persoonlijke gegevens bij deze applicatie zijn daardoor mogelijk niet meer toegankelijk.",
     "deleteTokenConfirmation": "Weet je zeker dat de toegang voor {{name}} wilt intrekken?",
     "deleteToken": "Beveiligingssleutel intrekken",
-    "deleted": "eduID verwijderd",
+    "deleted": "govID verwijderd",
     "tokenDeleted": "Beveiligingssleutels verwijderd"
   },
   "institution": {
     "title": "Gekoppelde instelling",
-    "info": "Deze instelling is op {{date}} om {{hours}}: {{minutes}} gekoppeld aan jouw eduID.",
+    "info": "Deze instelling is op {{date}} om {{hours}}: {{minutes}} gekoppeld aan jouw govID.",
     "name": "Naam van de instelling",
     "eppn": "Identifier bij de instelling",
     "displayName": "Weergavenaam",
@@ -1596,7 +1596,7 @@ const nl = {
     "deleted": "De informatie ontvangen van {{name}} is verwijderd",
     "back": "/instellingen",
     "deleteInstitution": "Verwijder deze informatie",
-    "deleteInstitutionConfirmation": "Voor sommige applicaties waarop je wilt inloggen met eduID zijn gevalideerde gegevens nodig. Als je deze gegevens verwijdert, kan je je niet meer aanmelden bij deze toepassingen.<br/><br/>Mogelijk wordt je gevraagd om je gegevens opnieuw te valideren als je er inlogt."
+    "deleteInstitutionConfirmation": "Voor sommige applicaties waarop je wilt inloggen met govID zijn gevalideerde gegevens nodig. Als je deze gegevens verwijdert, kan je je niet meer aanmelden bij deze toepassingen.<br/><br/>Mogelijk wordt je gevraagd om je gegevens opnieuw te valideren als je er inlogt."
   },
   "credential": {
     "title": "Bewerk passkey",
@@ -1608,13 +1608,13 @@ const nl = {
     "updated": "Je passkey {{name}} is bewaard",
     "back": "/weauthn",
     "deleteCredential": "Verwijder passkey",
-    "deleteCredentialConfirmation": "Weet je zeker dat je de passkey {{name}} wilt verwijderen? De passkey wordt verwijderd uit je eduID account, maar wordt niet verwijderd uit je browser en / of van je YubiKey-apparaat."
+    "deleteCredentialConfirmation": "Weet je zeker dat je de passkey {{name}} wilt verwijderen? De passkey wordt verwijderd uit je govID account, maar wordt niet verwijderd uit je browser en / of van je YubiKey-apparaat."
   },
   "password": {
     "addTitle": "Toevoegen wachtwoord",
     "updateTitle": "Wijzig wachtwoord",
-    "addInfo": "Als je een wachtwoord aan je eduID-account wilt toevoegen, klik dan hieronder op <strong>Bevestigen</strong> om direct een e-mail te ontvangen met een link om een wachtwoord toe te voegen.",
-    "updateInfo": "Als je het wachtwoord van je eduID-account wilt resetten of verwijderen, druk hieronder op <strong>Bevestigen</strong> om direct een e-mail te ontvangen met een link om je huidige wachtwoord opnieuw in te stellen of te verwijderen.\n",
+    "addInfo": "Als je een wachtwoord aan je govID-account wilt toevoegen, klik dan hieronder op <strong>Bevestigen</strong> om direct een e-mail te ontvangen met een link om een wachtwoord toe te voegen.",
+    "updateInfo": "Als je het wachtwoord van je govID-account wilt resetten of verwijderen, druk hieronder op <strong>Bevestigen</strong> om direct een e-mail te ontvangen met een link om je huidige wachtwoord opnieuw in te stellen of te verwijderen.\n",
     "resetTitle": "Stel je wachtwoord opnieuw in",
     "newPassword": "Nieuw wachtwoord",
     "confirmPassword": "Bevestig nieuw wachtwoord",
@@ -1649,20 +1649,20 @@ const nl = {
     "nameRequired": "Voordat je een beveiligingssleutel kan toevoegen, moet je deze eerst een naam geven.",
     "revoke": "Intrekken",
     "addDevice": "Voeg dit apparaat toe",
-    "info": "Een beveiligingssleutel is een los of ingebouwd apparaat dat strikt persoonlijk van jou is, waarmee je kunt bewijzen dat jij de rechtmatige gebruiker van je eduID-account bent. Nadat je een beveiligingssleutel hebt toegevoegd aan je eduID-account kun je deze gebruiken om mee in te loggen, naast een magische link of wachtwoord.",
+    "info": "Een beveiligingssleutel is een los of ingebouwd apparaat dat strikt persoonlijk van jou is, waarmee je kunt bewijzen dat jij de rechtmatige gebruiker van je govID-account bent. Nadat je een beveiligingssleutel hebt toegevoegd aan je govID-account kun je deze gebruiken om mee in te loggen, naast een magische link of wachtwoord.",
     "back": "/security",
     "setUpdate": "Start",
     "updateUpdate": "Voeg deze beveiligingssleutel toe",
     "credentialName": "Naam van beveiligingssleutel",
     "credentialNamePlaceholder": "bijv. mijn gele Yubikey",
     "test": "Test",
-    "testInfo": "Druk op de <strong>test</strong>knop om een 1 van je beveiligingssleutels te testen. Je wordt doorgestuurd naar het eduID loginscherm.",
+    "testInfo": "Druk op de <strong>test</strong>knop om een 1 van je beveiligingssleutels te testen. Je wordt doorgestuurd naar het govID loginscherm.",
     "testFlash": "Je hebt met succes de beveiligingssleutel getest voor inloggen."
   },
   "rememberMe": {
     "updated": "Dit apparaat wordt niet langer onthouden",
     "forgetMeTitle": "Onthoud dit apparaat",
-    "info": "Dit apparaat wordt onthouden. Je bent hierdoor automatisch ingelogd met eduID.",
+    "info": "Dit apparaat wordt onthouden. Je bent hierdoor automatisch ingelogd met govID.",
     "cancel": "Annuleren",
     "update": "Vergeet dit apparaat",
     "forgetMeConfirmation": "Weet je zeker dat je dit apparaat niet langer wilt onthouden?",
@@ -1683,11 +1683,11 @@ const nl = {
     "creationDate": "{{date}} om {{hours}}:{{minutes}}"
   },
   "getApp": {
-    "header": "Download de eduID app",
-    "info": "Download en installeer <a href=\"https://eduid.nl/help\" target=\"_blank\">de eduID app</a> (uitgegeven door SURF) op je mobiele apparaat.",
+    "header": "Download de govID app",
+    "info": "Download en installeer <a href=\"https://govid.nl/help\" target=\"_blank\">de govID app</a> (uitgegeven door SURF) op je mobiele apparaat.",
     "google": "https://play.google.com/store/apps/details?id=nl.eduid",
     "apple": "https://apps.apple.com/nl/app/eduid/id1600756434",
-    "after": "Als je de eduID app op je telefoon hebt gedownload, kom dan hier terug en klik op volgende.",
+    "after": "Als je de govID app op je telefoon hebt gedownload, kom dan hier terug en klik op volgende.",
     "back": "Terug",
     "next": "Volgende"
   },
@@ -1701,8 +1701,8 @@ const nl = {
     "here": " hier "
   },
   "enrollApp": {
-    "header": "Voltooi de installatie in de eduID app",
-    "scan": "Scan deze QR-code met je eduID app",
+    "header": "Voltooi de installatie in de govID app",
+    "scan": "Scan deze QR-code met je govID app",
     "timeOut": "Sessie timeout",
     "timeOutInfoFirst": "Je sessie is verlopen. Klik op deze ",
     "timeOutInfoLast": " om het opnieuw te proberen.",
@@ -1716,15 +1716,15 @@ const nl = {
   "recovery": {
     "header": "Een herstelmethode instellen",
     "changeHeader": "Verander je herstelmethode",
-    "info": "Als je de eduID app niet meer kunt gebruiken, bijvoorbeeld bij verlies van je mobiele telefoon, kun je met de herstelmethode de eduID app opnieuw registreren.",
-    "changeInfo": "Je bent succesvol geauthenticeerd met je eduID app. Je kan nu je herstelmethode voor de eduID app veranderen. LET OP: je huidige herstelmethode komt te vervallen.",
+    "info": "Als je de govID app niet meer kunt gebruiken, bijvoorbeeld bij verlies van je mobiele telefoon, kun je met de herstelmethode de govID app opnieuw registreren.",
+    "changeInfo": "Je bent succesvol geauthenticeerd met je govID app. Je kan nu je herstelmethode voor de govID app veranderen. LET OP: je huidige herstelmethode komt te vervallen.",
     "methods": "De volgende methoden zijn beschikbaar.",
     "phoneNumber": "Registreer hersteltelefoonnummer.",
     "phoneNumberInfo": "Je ontvangt een SMS met een verificatiecode.",
     "backupCode": "Registreer herstelcode.",
     "backupCodeInfo": "Bewaar deze code op een veilige plek.",
     "save": "Bewaar de code ergens veilig.",
-    "active": "Deze code is nu actief en je eduID app is klaar om te gebruiken.",
+    "active": "Deze code is nu actief en je govID app is klaar om te gebruiken.",
     "copy": "Kopieer de code",
     "copied": "Gekopieerd",
     "continue": "Mijn code is veilig. Doorgaan",
@@ -1733,7 +1733,7 @@ const nl = {
     "finalizedRegistrationExplanation": "Je mag geen nieuwe herstelmethode registreren omdat je al een bestaande herstelmethode hebt. Wijzig je herstelmethode ",
     "finalizedRegistrationHere": "hier.",
     "finalizedRegistrationBackupCode": "Je herstelcode is: ",
-    "backButtonWarning": "Je eduID-app is al succesvol toegevoegd aan je account. Je kunt je herstelcode niet aanpassen door terug te gaan. Als je terug gaat, krijg je een foutmelding te zien.",
+    "backButtonWarning": "Je govID-app is al succesvol toegevoegd aan je account. Je kunt je herstelcode niet aanpassen door terug te gaan. Als je terug gaat, krijg je een foutmelding te zien.",
     "backButtonWarningTitle": "Terug gaan is afgeraden",
     "backButtonWarningConfirmation": "Ok",
     "requestRecoveryCode": "Als je geen telefoonnummer kunt opgeven, ",
@@ -1749,47 +1749,47 @@ const nl = {
   },
   "congrats": {
     "header": "Succes",
-    "info": "Je kunt nu de eduID app gebruiken om snel in te loggen bij applicaties die eduID gebruiken.",
+    "info": "Je kunt nu de govID app gebruiken om snel in te loggen bij applicaties die govID gebruiken.",
     "changeInfo": "Je hebt je herstelmethode veranderd.",
     "next": "Terug naar instellingen"
   },
   "deactivate": {
-    "titleDelete": "Deactiveer je eduID app",
-    "info": "Je kunt je eduID app deactiveren als je de app opnieuw wilt installeren of als je een nieuw apparaat hebt.",
+    "titleDelete": "Deactiveer je govID app",
+    "info": "Je kunt je govID app deactiveren als je de app opnieuw wilt installeren of als je een nieuw apparaat hebt.",
     "recoveryCode": "Herstelcode",
-    "recoveryCodeInfo": "Vul de <strong>herstelcode</strong> in die je tijdens de eduID app registratie hebt bewaard.",
+    "recoveryCodeInfo": "Vul de <strong>herstelcode</strong> in die je tijdens de govID app registratie hebt bewaard.",
     "verificationCode": "SMS verificatiecode",
     "codeIncorrect": "Verkeerde verificatiecode",
     "next": "Volgende",
     "deactivateApp": "Deactiveer",
     "sendSms": "Druk op volgende om een SMS met een verificatiecode naar je geregistreerde telefoonnummer te sturen.",
-    "maxAttempts": "Maximum aantal pogingen bereikt. Neem contact op met <a href=\"mailto:help@eduid.nl\">help@eduid.nl</a> voor hulp."
+    "maxAttempts": "Maximum aantal pogingen bereikt. Neem contact op met <a href=\"mailto:help@govid.nl\">help@govid.nl</a> voor hulp."
   },
   "backupCodes": {
     "title": "Herstelmethode",
-    "info": "Je hebt de eduID app geïnstalleerd en geregistreerd. Om je herstelmethode te wijzigen, moet je je eerst authenticeren met de eduID app.",
+    "info": "Je hebt de govID app geïnstalleerd en geregistreerd. Om je herstelmethode te wijzigen, moet je je eerst authenticeren met de govID app.",
     "phoneNumber": "Mobiel nummer",
     "startTiqrAuthentication": "Wijzig",
     "code": "Code"
   },
   "useApp": {
-    "header": "Controleer je eduID app",
+    "header": "Controleer je govID app",
     "info": "We hebben een pushmelding naar je app gestuurd om te verifiëren dat jij het bent die probeert in te loggen.",
-    "scan": "Scan deze QR-code met je eduID app",
+    "scan": "Scan deze QR-code met je govID app",
     "noNotification": "Geen melding?",
     "qrCodeLink": "Maak een QR-code",
     "qrCodePostfix": "en scan deze.",
     "offline": "Wanneer je apparaat offline is, moet je een ",
     "offlineLink": "eenmalige code invoeren.",
     "lost": "Je app verloren?",
-    "lostLink": "Lees op <a href=\"https://eduid.nl/help\" target=\"_blank\">hoe je een nieuwe moet registreren</a>.",
+    "lostLink": "Lees op <a href=\"https://govid.nl/help\" target=\"_blank\">hoe je een nieuwe moet registreren</a>.",
     "timeOut": "Sessie timeout",
     "timeOutInfoFirst": "Je sessie is verlopen. Klik op deze ",
     "timeOutInfoLast": " om het opnieuw te proberen.",
     "timeOutInfoLink": "link",
     "responseIncorrect": "De code is niet juist.",
     // Unused translation
-    "suspendedResult": "De verficatie van je eduID app is mislukt. ",
+    "suspendedResult": "De verficatie van je govID app is mislukt. ",
     // Unused translation
     "accountNotSuspended": "Je kan het opnieuw proberen.",
     // Unused translation
@@ -1800,32 +1800,32 @@ const nl = {
     "minute": "minuut"
   },
   "createFromInstitution": {
-    "title": "Maak een eduID van je instelling",
-    "header": "Je staat op het punt een eduID-account aan te maken dat wordt gekoppeld aan je instellingsaccount.",
-    "alreadyHaveAnEduID": "Heb je al een eduID-account? <a href=\"{{location}}\">Login!</a>",
-    "info": "Als je verder gaat, wordt je gevraagd om in te loggen bij de instelling die je aan je eduID wilt koppelen. Na een succesvolle login kom je hier terug.",
+    "title": "Maak een govID van je instelling",
+    "header": "Je staat op het punt een govID-account aan te maken dat wordt gekoppeld aan je instellingsaccount.",
+    "alreadyHaveAnEduID": "Heb je al een govID-account? <a href=\"{{location}}\">Login!</a>",
+    "info": "Als je verder gaat, wordt je gevraagd om in te loggen bij de instelling die je aan je govID wilt koppelen. Na een succesvolle login kom je hier terug.",
     "startFlow": "Start registratie",
-    "welcome": "Je eduID account is aangemaakt",
-    "welcomeExisting": "Je eduID account is gekoppeld aan de vertrouwde instellingsaccount"
+    "welcome": "Je govID account is aangemaakt",
+    "welcomeExisting": "Je govID account is gekoppeld aan de vertrouwde instellingsaccount"
   },
   "linkFromInstitution": {
     "header": "Hallo {{name}}",
-    "info": "Je bent succesvol ingelogd bij je instelling. Voer nu je persoonlijke email in, dit wordt je eduID email.",
+    "info": "Je bent succesvol ingelogd bij je instelling. Voer nu je persoonlijke email in, dit wordt je govID email.",
     "email": "Je e-mail",
     "emailPlaceholder": "e.g. user@gmail.com",
-    "emailForbidden": "Het aanmaken van een eduID-account met deze email is niet toegestaan, neem contact op met <a href=\"mailto:help@eduid.nl\">help@eduid.nl</a> als je denkt dat het e-maildomein geldig is.",
+    "emailForbidden": "Het aanmaken van een govID-account met deze email is niet toegestaan, neem contact op met <a href=\"mailto:help@govid.nl\">help@govid.nl</a> als je denkt dat het e-maildomein geldig is.",
     "emailInUse1": "Dit e-mailadres is al in gebruik.",
     "emailInUse2": "Probeer een andere, of ",
-    "emailInUse3": " koppel met dit eduID account.",
+    "emailInUse3": " koppel met dit govID account.",
     "invalidEmail": "Ongeldig e-mailadres",
     "institutionDomainNameWarning": "Het lijkt erop dat je een instellings e-mailadres hebt ingevoerd. Houd er rekening mee dat wanneer je niet meer studeert of werkt bij die instelling, je geen toegang meer hebt tot dat e-mail adres.",
-    "institutionDomainNameWarning2": "We raden je aan om je persoonlijke e-mailadres te gebruiken voor eduID.",
+    "institutionDomainNameWarning2": "We raden je aan om je persoonlijke e-mailadres te gebruiken voor govID.",
     "allowedDomainNamesError": "Domeinnaam {{domain}} niet toegestaan.",
-    "allowedDomainNamesError2": "eduID is beperkt om alleen te worden gebruikt door toegestane domeinen.",
+    "allowedDomainNamesError2": "govID is beperkt om alleen te worden gebruikt door toegestane domeinen.",
     // Unused translation
-    "agreeWithTerms": "<span>Ik ga akkoord met <a tabindex='-1' href='https://eduid.nl/gebruiksvoorwaarden/' target='_blank'>de voorwaarden.</a> En ik begrijp <a tabindex='-1' href='https://eduid.nl/privacyverklaring/' target='_blank'>de privacyverklaring</a>.</span>",
+    "agreeWithTerms": "<span>Ik ga akkoord met <a tabindex='-1' href='https://govroam.nl/aansluiten/voorwaarden/' target='_blank'>de voorwaarden.</a> En ik begrijp <a tabindex='-1' href='https://govroam.nl/stichting-govroam/privacy/' target='_blank'>de privacyverklaring</a>.</span>",
     // Unused translation
-    "requestEduIdButton": "Vraag je eduID aan"
+    "requestEduIdButton": "Vraag je govID aan"
   },
   "pollFromInstitution": {
     "header": "Open je mailbox!",
@@ -1868,7 +1868,7 @@ const nl = {
         "useEuropean": "Selecteer een Europees ID",
         "cantUse": "Neem contact met de Service Desk",
         // Unused translation
-        "help": "Kun je deze opties niet gebruiken, bezoek dan onze <a href='https://eduid.nl/help' target='_blank' rel='noreferrer'>support pagina's</a>"
+        "help": "Kun je deze opties niet gebruiken, bezoek dan onze <a href='https://govid.nl/help' target='_blank' rel='noreferrer'>support pagina's</a>"
       },
       "bank": {
         "select": "Selecteer je bank",
@@ -1902,7 +1902,7 @@ const nl = {
   },
   "serviceDesk": {
     "errorOccured": "Fout opgetreden",
-    "errorOccuredInfo": "De servicedesk is momenteel niet bereikbaar. Neem voor ondersteuning contact op met <a href='mailto: help@eduid.nl'>help@eduid.nl</a>."
+    "errorOccuredInfo": "De servicedesk is momenteel niet bereikbaar. Neem voor ondersteuning contact op met <a href='mailto: help@govid.nl'>help@govid.nl</a>."
   }
 };
 

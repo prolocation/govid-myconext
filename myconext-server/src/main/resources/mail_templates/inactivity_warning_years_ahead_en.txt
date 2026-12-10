@@ -1,14 +1,14 @@
 Dear {{name}},
 
-We want to remind you that you have an eduID account that you haven’t used for {{inactivity_period_en}}. Log in to eduid.nl and keep your account up to date. And check your details, such as your email address and login preferences. You can find these under ‘Security’ at mijn.eduid.nl.
+We want to remind you that you have an govID account that you haven’t used for {{inactivity_period_en}}. Log in to govid.nl and keep your account up to date. And check your details, such as your email address and login preferences. You can find these under ‘Security’ at mijn.govid.nl.
 
 {{> inactivity_services_en.txt}}
 
-By keeping your eduID up to date, you’ll maintain long-term access to services from educational and research institutions in the Netherlands.
+By keeping your govID up to date, you’ll maintain long-term access to services from educational and research institutions in the Netherlands.
 
 Kind regards,
-Team eduID
+Team govID
 
-Note: you cannot reply to this email. Need help? Visit eduid.nl/support
+Note: you cannot reply to this email. Need help? Visit govid.nl/support
 
 {{> footer_en.txt}}

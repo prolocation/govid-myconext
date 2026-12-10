@@ -88,5 +88,5 @@
 <SubContent question={I18n.t("Options.NoLogin")}
             preLink={I18n.t("Options.Learn")}
             linkText={I18n.t("Options.LearnLink")}
-            href="https://eduid.nl/help"
+            href="https://govid.nl/help"
             interContent="true"/>

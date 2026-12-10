@@ -53,7 +53,7 @@ public class InactivityMailTest extends AbstractMailBoxTest {
         List<MimeMessage> mimeMessages = mailMessages();
         assertEquals(4, mimeMessages.size());
         String allContent = mimeMessages.stream().map(this::messageContent).collect(Collectors.joining());
-        assertFalse(allContent.contains("If your eduID account is deleted"));
+        assertFalse(allContent.contains("If your govID account is deleted"));
 
         Stream.of(UserInactivity.values()).forEach(userInactivity -> {
             User user = userRepository.findOneUserByEmail(userInactivity.name());
@@ -109,7 +109,7 @@ public class InactivityMailTest extends AbstractMailBoxTest {
         String allContent = mimeMessages.stream().map(this::messageContent).collect(Collectors.joining());
         List.of("1 jaar", "2 jaar", "5 jaar", "1 maand", "1 week")
                 .forEach(s -> assertTrue(allContent.contains(s), "Contains " + s));
-        assertFalse(allContent.contains("Als je eduID account verwijderd is"));
+        assertFalse(allContent.contains("Als je govID account verwijderd is"));
     }
 
     @SneakyThrows

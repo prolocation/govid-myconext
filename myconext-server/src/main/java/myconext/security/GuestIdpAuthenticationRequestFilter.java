@@ -800,7 +800,7 @@ public class GuestIdpAuthenticationRequestFilter extends OncePerRequestFilter {
             if (samlAuthenticationRequest.isTiqrFlow() || applySsoMfa) {
                 authnContextClassRefValue = ACR.selectACR(authenticationContextClassReferences, false);
             } else {
-                optionalMessage = "The requesting service has indicated that a login with the eduID app is required to login.";
+                optionalMessage = "The requesting service has indicated that a login with the govID app is required to login.";
                 samlStatus = SAMLStatus.NO_AUTHN_CONTEXT;
             }
         }

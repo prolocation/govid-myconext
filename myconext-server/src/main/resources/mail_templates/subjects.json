@@ -1,59 +1,59 @@
 {
   "account_confirmation": {
-    "en": "Your eduID has been created",
-    "nl": "Je eduID is aangemaakt"
+    "en": "Your govID has been created",
+    "nl": "Je govID is aangemaakt"
   },
   "account_verification": {
-    "en": "Verify your eduID email",
-    "nl": "Bevestig je eduID e-mailadres"
+    "en": "Verify your govID email",
+    "nl": "Bevestig je govID e-mailadres"
   },
   "account_validated": {
-    "en": "Your eduID has been validated",
-    "nl": "Je eduID is gevalideerd"
+    "en": "Your govID has been validated",
+    "nl": "Je govID is gevalideerd"
   },
   "one_time_login_code": {
-    "en": "eduID login code",
-    "nl": "eduID login code"
+    "en": "govID login code",
+    "nl": "govID login code"
   },
   "one_time_login_code_new_user": {
-    "en": "Confirm your eduID email with code",
-    "nl": "Bevestig je eduID e-mailadres met een code"
+    "en": "Confirm your govID email with code",
+    "nl": "Bevestig je govID e-mailadres met een code"
   },
   "reset_password": {
-    "en": "Reset your eduID password",
-    "nl": "Reset je eduID wachtwoord"
+    "en": "Reset your govID password",
+    "nl": "Reset je govID wachtwoord"
   },
   "reset_password_code": {
-    "en": "Reset your eduID password with code",
-    "nl": "Reset je eduID wachtwoord met een code"
+    "en": "Reset your govID password with code",
+    "nl": "Reset je govID wachtwoord met een code"
   },
   "add_password": {
-    "en": "Add an eduID password",
-    "nl": "Toevoegen eduID wachtwoord"
+    "en": "Add an govID password",
+    "nl": "Toevoegen govID wachtwoord"
   },
   "add_password_code": {
-    "en": "Add an eduID password with code",
-    "nl": "Voeg een eduID wachtwoord toe met een code"
+    "en": "Add an govID password with code",
+    "nl": "Voeg een govID wachtwoord toe met een code"
   },
   "update_email": {
-    "en": "Update your eduID email",
-    "nl": "Verander je eduID email"
+    "en": "Update your govID email",
+    "nl": "Verander je govID email"
   },
   "change_email_code": {
-    "en": "Update your eduID email with code",
-    "nl": "Verander je eduID email met een code"
+    "en": "Update your govID email with code",
+    "nl": "Verander je govID email met een code"
   },
   "confirmation_update_email": {
-    "en": "Change of eduID email",
-    "nl": "Aanpassing eduID email"
+    "en": "Change of govID email",
+    "nl": "Aanpassing govID email"
   },
   "verification_code": {
-    "en": "eduID verification code",
-    "nl": "eduID verificatie code"
+    "en": "govID verification code",
+    "nl": "govID verificatie code"
   },
   "new_device": {
-    "en": "New eduID device sign-in",
-    "nl": "Nieuw apparaat ingelogd op eduID"
+    "en": "New govID device sign-in",
+    "nl": "Nieuw apparaat ingelogd op govID"
   },
   "error_email": {
     "en": "Unexpected error occurred",
@@ -64,27 +64,27 @@
     "nl": "Tip: gebruik je persoonlijke e-mailadres"
   },
   "nudge_eduid_app": {
-    "en": "Log in faster and more securely with the eduID app",
-    "nl": "Log sneller en veiliger in met de eduID app"
+    "en": "Log in faster and more securely with the govID app",
+    "nl": "Log sneller en veiliger in met de govID app"
   },
   "inactivity_warning_years_ahead": {
-    "en": "Keep your eduID up to date",
-    "nl": "Houd je eduID up-to-date"
+    "en": "Keep your govID up to date",
+    "nl": "Houd je govID up-to-date"
   },
   "inactivity_warning_short_term": {
-    "en": "Important: your eduID will be deleted soon",
-    "nl": "Belangrijk: je eduID wordt binnenkort verwijderd"
+    "en": "Important: your govID will be deleted soon",
+    "nl": "Belangrijk: je govID wordt binnenkort verwijderd"
   },
   "service_desk_control_code": {
     "en": "Your verification code to conform your identity",
     "nl": "Je verificatie-code om je identiteit te bevestigen"
   },
   "linked_account_added_eduid": {
-    "en": "An account has been linked to your eduID",
-    "nl": "Er is een account gekoppeld aan je eduID"
+    "en": "An account has been linked to your govID",
+    "nl": "Er is een account gekoppeld aan je govID"
   },
   "linked_account_added_institution": {
-    "en": "Your institutional account was linked to an eduID",
-    "nl": "Je instellingsaccount is gekoppeld aan een eduID"
+    "en": "Your institutional account was linked to an govID",
+    "nl": "Je instellingsaccount is gekoppeld aan een govID"
   }
 }

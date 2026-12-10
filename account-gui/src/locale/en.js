@@ -11,7 +11,7 @@ const en = {
   },
   "Start": {
     "Hi": "Hello {{name}}!",
-    "Manage": "Manage your personal info, your privacy and the security of your eduID."
+    "Manage": "Manage your personal info, your privacy and the security of your govID."
   },
   "EnvironmentSwitcher": {
     "Button": "Environment",
@@ -28,7 +28,7 @@ const en = {
   },
   "HomeView": {
     "MainText": {
-      "FirstPart": "Your eduID app",
+      "FirstPart": "Your govID app",
       "SecondPart": "is ready for use"
     },
     "SecurityButton": "Security",
@@ -38,7 +38,7 @@ const en = {
   },
   "ScanView": {
     "Title": "Scan the QR-code",
-    "MainText": "<strong>Don't see a QR code?</strong><br/>\nGo to <a href=\"https://eduid.nl/security\" target=\"_blank\">eduid.nl/security</a> on your computer<br/>\nCreate a QR code<br/>\nScan the code here\n",
+    "MainText": "<strong>Don't see a QR code?</strong><br/>\nGo to <a href=\"https://govid.nl/security\" target=\"_blank\">govid.nl/security</a> on your computer<br/>\nCreate a QR code<br/>\nScan the code here\n",
     "MainTextBoldPart": "Don't see a QR code?",
     "Flashlight": {
       "NotAvailable": "Torch isn't available",
@@ -47,7 +47,7 @@ const en = {
     "Error": "Error"
   },
   "Header": {
-    "Title": "eduID",
+    "Title": "govID",
     "Logout": "Logout",
     "LogOff": "Log Off"
   },
@@ -60,8 +60,8 @@ const en = {
     "HighLight": "existing registration",
     "LogoutStatus": "Close the browser to log out.",
     "LoginAgain": "Log in again",
-    "DeleteTitle": "Your eduID has been deleted",
-    "DeleteStatus": "Close the browser to delete the eduID.",
+    "DeleteTitle": "Your govID has been deleted",
+    "DeleteStatus": "Close the browser to delete the govID.",
     "RegisterAgain": "Register again"
   },
   "NotFound": {
@@ -71,16 +71,16 @@ const en = {
   "YourVerifiedInformation": {
     "Title": "Your verified information",
     "Subtitle": "This is an overview of your information verified by educational or research institutions.",
-    "ExplainIcon": "This icon indicates that your eduID uses this information.",
+    "ExplainIcon": "This icon indicates that your govID uses this information.",
     "FromInstitution": "From {{name}}",
     "AtInstitution": "At {{name}}",
     "ReceivedOn": "Received on ",
     "ValidUntil": "Valid until ",
     "RemoveThisInformation": "Remove this information",
-    "FromYourEduID": " from you eduID",
+    "FromYourEduID": " from you govID",
     "ConfirmRemoval": {
       "Title": "Delete this information?",
-      "Description": "Note: This information is required to log in with your eduID on certain websites. You can add the information again later.",
+      "Description": "Note: This information is required to log in with your govID on certain websites. You can add the information again later.",
       "Button": {
         "Cancel": "No, go back",
         "YesDelete": "Yes, delete"
@@ -89,7 +89,7 @@ const en = {
   },
   "Profile": {
     "YouAreLoggedIn": "You are logged in",
-    "ManageYourAccount": "Manage your eduID",
+    "ManageYourAccount": "Manage your govID",
     "AccountLinkError": {
       "Title": "Could not retrieve URL for connecting your current account."
     },
@@ -106,7 +106,7 @@ const en = {
     "ProvidedBy": "provided by",
     "ProvidedByYou": "Provided by you",
     "Title": "Your personal info",
-    "Info": "Your personal information may be shared when you use eduID to log in to other websites.",
+    "Info": "Your personal information may be shared when you use govID to log in to other websites.",
     "YourIdentity": "Your identity",
     "Verified": "verified",
     "NotVerified": "not verified",
@@ -135,7 +135,7 @@ const en = {
     "StudentInfo": "You have not yet proven that you are a student in the Netherlands.",
     "Prove": "Prove",
     "Trusted": "Connection with official party",
-    "TrustedInfo": "You eduID is not yet connected to a official party",
+    "TrustedInfo": "You govID is not yet connected to a official party",
     "Link": "Connect",
     "Institution": "Educational or research institution",
     "InstitutionAt": "At {{name}}",
@@ -148,15 +148,15 @@ const en = {
     "Proceed": "Proceed",
     "VerifyFirstAndLastName": {
       "AddInstitution": "Verify name",
-      "AddInstitutionConfirmation": "When you proceed you will be asked to login at the institution you want to connect to your eduID. First, select which institution you want to connect; then, login at that institution.<br/><br/>After a successful login you will come back here."
+      "AddInstitutionConfirmation": "When you proceed you will be asked to login at the institution you want to connect to your govID. First, select which institution you want to connect; then, login at that institution.<br/><br/>After a successful login you will come back here."
     },
     "VerifyStudent": {
       "AddInstitution": "Prove student",
-      "AddInstitutionConfirmation": "When you proceed you will be asked to login at the institution you want to connect to your eduID. First, select which institution you want to connect; then, login at that institution.<br/><br/>After a successful login you will come back here."
+      "AddInstitutionConfirmation": "When you proceed you will be asked to login at the institution you want to connect to your govID. First, select which institution you want to connect; then, login at that institution.<br/><br/>After a successful login you will come back here."
     },
     "VerifyParty": {
       "AddInstitution": "Connect institution",
-      "AddInstitutionConfirmation": "When you proceed you will be asked to login at the institution you want to connect to your eduID. First, select which institution you want to connect; then, login at that institution.<br/><br/>After a successful login you will come back here."
+      "AddInstitutionConfirmation": "When you proceed you will be asked to login at the institution you want to connect to your govID. First, select which institution you want to connect; then, login at that institution.<br/><br/>After a successful login you will come back here."
     }
   },
   "EppnAlreadyLinked": {
@@ -164,9 +164,9 @@ const en = {
       "AccountNotConnected": "Account not connected!",
       "VerificationFailed": "Verification failed!"
     },
-    "Info": "Your eduID could not be connected. The account with which you just logged in, is already connected to a different eduID: {{email}}.",
-    "InfoExternalAccountWithoutEmail": "Your eduID could not be verified. The external account with which you just logged in, is already linked to a different eduID account.",
-    "InfoExternalAccountWithEmail": "Your eduID could not be verified. The external account with which you just logged in, is already linked to a different eduID account: {{email}}",
+    "Info": "Your govID could not be connected. The account with which you just logged in, is already connected to a different govID: {{email}}.",
+    "InfoExternalAccountWithoutEmail": "Your govID could not be verified. The external account with which you just logged in, is already linked to a different govID account.",
+    "InfoExternalAccountWithEmail": "Your govID could not be verified. The external account with which you just logged in, is already linked to a different govID account: {{email}}",
     "RetryButton": "Retry"
   },
   "Edit": {
@@ -211,7 +211,7 @@ const en = {
         "SessionExpired": "Reason: Your session expired."
       }
     },
-    "Description": "The following information has been added to your eduID.",
+    "Description": "The following information has been added to your govID.",
     "FullName": "Full name",
     "Continue": "Continue"
   },
@@ -228,9 +228,9 @@ const en = {
     }
   },
   "DeleteAccount": {
-    "Title": "Delete your eduID",
-    "Disclaimer": "Note: if you delete your eduID, you will also <strong>lose your unique eduID number</strong> connected to your email address.",
-    "LongDescription": "You can delete your eduID whenever you want.\nWhen you create a new eduID with the same email address, you’ll receive a new eduID number. This new number may cause some websites to recognize you as a new user. Good to know: deleting your eduID does not mean that all websites connected to your eduID will also delete your personal info.",
+    "Title": "Delete your govID",
+    "Disclaimer": "Note: if you delete your govID, you will also <strong>lose your unique govID number</strong> connected to your email address.",
+    "LongDescription": "You can delete your govID whenever you want.\nWhen you create a new govID with the same email address, you’ll receive a new govID number. This new number may cause some websites to recognize you as a new user. Good to know: deleting your govID does not mean that all websites connected to your govID will also delete your personal info.",
     "DeleteAccountButton": "Delete your account"
   },
   "OneTimePassword": {
@@ -249,7 +249,7 @@ const en = {
     "CloseButton": "Close"
   },
   "ConfirmDelete": {
-    "Title": "Are you sure you want to delete your eduID?",
+    "Title": "Are you sure you want to delete your govID?",
     "Disclaimer": "You cannot undo this action.",
     "TypeNameToConfirm": "Type your first and last name as they appear in 'Your personal info' to proceed.",
     "YourFullNameLabel": "Your full name",
@@ -263,22 +263,22 @@ const en = {
       "Description": "The name you have typed does not match the name in your profile: \"{{name}}\""
     },
     "DeleteError": {
-      "Title": "Your eduID couldn't be deleted"
+      "Title": "Your govID couldn't be deleted"
     }
   },
   "MyAccount": {
-    "Title": "Information in your eduID",
-    "AccountCreatedOn": "Your eduID was created on",
+    "Title": "Information in your govID",
+    "AccountCreatedOn": "Your govID was created on",
     "AccountCreatedAt": "at",
-    "PersonalDataDisclaimer": "All the information in your eduID belongs to you. You can download or delete this information. It also includes technical keys and references.",
+    "PersonalDataDisclaimer": "All the information in your govID belongs to you. You can download or delete this information. It also includes technical keys and references.",
     "DownloadDataButton": "Download information",
-    "DeleteAccountButton": "Delete your eduID",
+    "DeleteAccountButton": "Delete your govID",
     "DownloadSuccess": "Your information was downloaded in your Downloads folder.",
     "DownloadError": "Failed to download your information"
   },
   "Security": {
     "Title": "Security",
-    "SubTitle": "How to log in to eduID",
+    "SubTitle": "How to log in to govID",
     "OtherMethods": "Other methods",
     "AddPassword": "Add a password",
     "PasswordPlaceholder": "• • • • • • • • • •",
@@ -287,21 +287,21 @@ const en = {
     "CredentialActivated": "{{name}}: Activated on {{date}}",
     "TwoFAKey": "Login with app",
     "ProvidedBy": "Provided by",
-    "NotAddedYet": "Not added to your eduID yet",
+    "NotAddedYet": "Not added to your govID yet",
     "NotSupported": "Not supported",
     "UseMagicLink": "Verification code email",
     "UseCode": "Verification code email",
-    "AddSecurityKeyInfo": "You can add a passkey to your eduIDto log in. You can use, for example, the built-in sensor of your device (TouchID, FaceID) or a separate hardware key (YubiKey).",
-    "RememberMeInfo": "<strong>Your device is currently remembered. You will be automatically logged in to eduID.</strong>",
-    "NoRememberMeInfo": "When logging in with your eduID, you can choose to <strong>stay logged in</strong>. This remembers your login on the device you use at that moment.",
+    "AddSecurityKeyInfo": "You can add a passkey to your govID to log in. You can use, for example, the built-in sensor of your device (TouchID, FaceID) or a separate hardware key (YubiKey).",
+    "RememberMeInfo": "<strong>Your device is currently remembered. You will be automatically logged in to govID.</strong>",
+    "NoRememberMeInfo": "When logging in with your govID, you can choose to <strong>stay logged in</strong>. This remembers your login on the device you use at that moment.",
     "ForgetMe": "Forget me",
     "Tiqr": {
       "Title": "Want to log in quicker and more secure next time?",
-      "Info": "The <strong>eduID app</strong> allows you to log in extra securely, without needing a password.",
+      "Info": "The <strong>govID app</strong> allows you to log in extra securely, without needing a password.",
       "Fetch": "Download app",
       "Deactivate": "Deactivate",
       "BackupCodes": "Recovery method",
-      "App": "eduID app",
+      "App": "govID app",
       "PhoneId": "Phone ID",
       "APNS": "iPhone",
       "APNS_DIRECT": "iPhone",
@@ -329,7 +329,7 @@ const en = {
       },
       "AlreadyEnrolled": {
         "Title": "Already enrolled on a different device",
-        "Description": "There is already a eduID app connected to this eduID.\nWould you like to unconnect that app and connect this one?\n"
+        "Description": "There is already a govID app connected to this govID.\nWould you like to unconnect that app and connect this one?\n"
       }
     }
   },
@@ -411,36 +411,36 @@ const en = {
     }
   },
   "Account": {
-    "Title": "Your eduID account",
-    "TitleDelete": "Delete your eduID",
+    "Title": "Your govID account",
+    "TitleDelete": "Delete your govID",
     "Info": "On this page you can manage your account.",
     "Created": "Created on",
     "Delete": "Delete your account",
     "Cancel": "Cancel",
-    "DeleteInfo": "Note: if you delete your eduID, you will also <strong>lose your unique eduID number</strong> connected to your email address.",
+    "DeleteInfo": "Note: if you delete your govID, you will also <strong>lose your unique govID number</strong> connected to your email address.",
     "Data": "Download information",
-    "PersonalInfo": "Press the button to download all your personal data from your eduID.",
+    "PersonalInfo": "Press the button to download all your personal data from your govID.",
     "DownloadData": "Download",
-    "DownloadDataConfirmation": "The download of your personal info from your eduID account contains all the information we have about you. It also contains technical keys and references.",
-    "DeleteTitle": "Deleting your eduID",
-    "Info1": "You can delete your eduID whenever you want.",
-    "Info2": "Note: if you delete your eduID, you will also lose your unique eduID number connected to your email address. When you create a new eduID with the same email address, you’ll receive a new eduID number. This new number may cause some websites to recognize you as a new user.",
-    "Info3": "Good to know: deleting your eduID does not mean that all websites connected to your eduID will also delete your info.",
-    "Info4": "Close the browser afterwards to complete the deletion of your eduID.",
-    "DeleteAccount": "Delete your eduID",
-    "DeleteAccountConfirmation": "Are you sure you want to delete your eduID?",
+    "DownloadDataConfirmation": "The download of your personal info from your govID account contains all the information we have about you. It also contains technical keys and references.",
+    "DeleteTitle": "Deleting your govID",
+    "Info1": "You can delete your govID whenever you want.",
+    "Info2": "Note: if you delete your govID, you will also lose your unique govID number connected to your email address. When you create a new govID with the same email address, you’ll receive a new govID number. This new number may cause some websites to recognize you as a new user.",
+    "Info3": "Good to know: deleting your govID does not mean that all websites connected to your govID will also delete your info.",
+    "Info4": "Close the browser afterwards to complete the deletion of your govID.",
+    "DeleteAccount": "Delete your govID",
+    "DeleteAccountConfirmation": "Are you sure you want to delete your govID?",
     "DeleteAccountSure": "Delete your account forever?",
     "DeleteAccountWarning": "You won’t be able to undo this action afterwards.",
-    "Proceed": "Type 'delete' if you are sure you want to delete your eduID.",
+    "Proceed": "Type 'delete' if you are sure you want to delete your govID.",
     "Name": "Your full name",
     "NamePlaceholder": "Your full name as used on your profile"
   },
   "DataActivity": {
     "Title": "Activity",
-    "Info": "When you use eduID to logon to other websites, the following information can be shared.",
+    "Info": "When you use govID to logon to other websites, the following information can be shared.",
     "ExplainIcon": "This icon indicates the service has access to your info.",
-    "AppsHeader": "Services you logged into using eduID.",
-    "NoServices": "You did not yet use eduID to login to any service.",
+    "AppsHeader": "Services you logged into using govID.",
+    "NoServices": "You did not yet use govID to login to any service.",
     "Name": "Name",
     "Add": "Connect new institution",
     "Access": "Can access your info",
@@ -449,9 +449,9 @@ const en = {
       "Login": "Login details",
       "Delete": "Delete these login details",
       "FirstLogin": "First login: ",
-      "UniqueEduID": "eduID#: ",
+      "UniqueEduID": "govID#: ",
       "HomePage": "Homepage",
-      "DeleteDisclaimer": "* If you delete these login details, this information will be removed from your eduID. You will still have an account with the service itself. To delete that account, please contact the service directly.",
+      "DeleteDisclaimer": "* If you delete these login details, this information will be removed from your govID. You will still have an account with the service itself. To delete that account, please contact the service directly.",
       "Access": "Granted access rights",
       "Details": "Access details",
       "Consent": "Consent given on: ",
@@ -461,7 +461,7 @@ const en = {
   },
   "DeleteService": {
     "Title": "Delete login details of ",
-    "Description": "If you delete these login details, this information will\n  be removed from your eduID. You will still have an\n  account with the service itself. To delete that account,\n  please contact the service directly.",
+    "Description": "If you delete these login details, this information will\n  be removed from your govID. You will still have an\n  account with the service itself. To delete that account,\n  please contact the service directly.",
     "Button": {
       "Confirm": "Yes, delete",
       "Cancel": "Cancel"
@@ -479,7 +479,7 @@ const en = {
   },
   "Institution": {
     "Title": "Connected institution",
-    "Info": "This institution was connected to your eduID on {{date}} at {{hours}}:{{minutes}}",
+    "Info": "This institution was connected to your govID on {{date}} at {{hours}}:{{minutes}}",
     "Name": "Name of educational or research institution",
     "Eppn": "Identifier at institution",
     "DisplayName": "Display name",
@@ -491,7 +491,7 @@ const en = {
     "Deleted": "The connection with your institution {{name}} has been removed",
     "Back": "/institutions",
     "DeleteInstitution": "Delete institution",
-    "DeleteInstitutionConfirmation": "Are you sure you want to delete the connection with this institution?<br/><br/>Some services require that you your eduID is connected to an educational institution. You may be asked to connect an institution again if you use such a service in the future."
+    "DeleteInstitutionConfirmation": "Are you sure you want to delete the connection with this institution?<br/><br/>Some services require that you your govID is connected to an educational institution. You may be asked to connect an institution again if you use such a service in the future."
   },
   "Credential": {
     "Title": "Edit passkey",
@@ -503,13 +503,13 @@ const en = {
     "Updated": "Your passkey {{name}} has been updated",
     "Back": "/weauthn",
     "DeleteCredential": "Delete passkey",
-    "DeleteCredentialConfirmation": "Are you sure you want to delete your passkey {{name}}? The passkey will be deleted from your eduID, but will not be removed from your browser and / or Yubikey device."
+    "DeleteCredentialConfirmation": "Are you sure you want to delete your passkey {{name}}? The passkey will be deleted from your govID, but will not be removed from your browser and / or Yubikey device."
   },
   "Password": {
     "AddTitle": "Add password",
     "UpdateTitle": "Change password",
-    "AddInfo": "Do you want to add a password to your eduID? Press <strong>Confirm</strong> below to receive an email with a code. Whereafter you can add a password.",
-    "UpdateInfo": "Do you want to reset or delete your eduID password? Press <strong>Confirm</strong> below to receive an email with a code. After you fill in the code you can reset or delete your password.",
+    "AddInfo": "Do you want to add a password to your govID? Press <strong>Confirm</strong> below to receive an email with a code. Whereafter you can add a password.",
+    "UpdateInfo": "Do you want to reset or delete your govID password? Press <strong>Confirm</strong> below to receive an email with a code. After you fill in the code you can reset or delete your password.",
     "ResetTitle": "Reset your password",
     "NewPassword": "New password",
     "ConfirmPassword": "Confirm new password",
@@ -543,14 +543,14 @@ const en = {
     "NameRequired": "Before you can add a new passkey you must give it a name.",
     "Revoke": "Revoke",
     "AddDevice": "Add device",
-    "Info": "A passkey is a separate or built-in device that is strictly personal to you, allowing you to prove that you are the owner of your eduID. Once you’ve added a passkey to your eduID, you can use it to log in. You can still log in using an email code or password as well.",
+    "Info": "A passkey is a separate or built-in device that is strictly personal to you, allowing you to prove that you are the owner of your govID. Once you’ve added a passkey to your govID, you can use it to log in. You can still log in using an email code or password as well.",
     "Back": "/security",
     "SetUpdate": "Start",
     "UpdateUpdate": "Add passkey",
     "CredentialName": "Passkey name",
     "CredentialNamePlaceholder": "e.g. my red Yubikey",
     "Test": "Test",
-    "TestInfo": "Press the <strong>test</strong> button to test one of your passkeys.\n You will be redirected to the eduID login screen.",
+    "TestInfo": "Press the <strong>test</strong> button to test one of your passkeys.\n You will be redirected to the govID login screen.",
     "TestFlash": "You successfully tested your security key to authenticate."
   },
   "RememberMe": {
@@ -563,7 +563,7 @@ const en = {
     "Privacy": "Privacy policy",
     "Terms": "Terms of Use",
     "Help": "Help",
-    "PoweredBy": "Powered by"
+    "PoweredBy": "Offered by govroam, based on software by"
   },
   "Modal": {
     "Cancel": "Cancel",
@@ -573,8 +573,8 @@ const en = {
     "CreationDate": "{{date}} at {{hours}}:{{minutes}}"
   },
   "GetApp": {
-    "Header": "Download the eduID app",
-    "Info": "Download the eduID app (by SURF) in one of the app stores.",
+    "Header": "Download the govID app",
+    "Info": "Download the govID app (by SURF) in one of the app stores.",
     "Google": "https://play.google.com/store/apps/details?id=nl.eduid",
     "Apple": "https://apps.apple.com/",
     "After": "Have you installed the app? Then press ‘Next’",
@@ -592,11 +592,11 @@ const en = {
     "MaxAttemptsPostNoReEnter": "to request a new verification"
   },
   "EnrollApp": {
-    "Header": "Finish setup in the eduID app"
+    "Header": "Finish setup in the govID app"
   },
   "Recovery": {
     "Header": "Set up a recovery method",
-    "Info": "Can’t log in to eduID through the app or email? Try using a recovery method instead.",
+    "Info": "Can’t log in to govID through the app or email? Try using a recovery method instead.",
     "Methods": "You can choose from these methods:",
     "PhoneNumber": "Add a recovery phone number",
     "PhoneNumberInfo": "You'll receive a SMS with a code.",
@@ -611,7 +611,7 @@ const en = {
   },
   "PhoneVerification": {
     "Header": "Add a phone number",
-    "Info": "Your phone number is only needed for the security of your eduID, such as logging in if you forget your password.",
+    "Info": "Your phone number is only needed for the security of your govID, such as logging in if you forget your password.",
     "Text": "We will send you a code to verify your phone number.",
     "Verify": "Send code",
     "PlaceHolder": "+31 612345678",
@@ -622,32 +622,32 @@ const en = {
   },
   "Congrats": {
     "Header": "Success",
-    "Info": "You can now use the eduID app to quickly log in to services that require eduID.",
+    "Info": "You can now use the govID app to quickly log in to services that require govID.",
     "Next": "Continue"
   },
   "Deactivate": {
-    "TitleDelete": "Deactivate your eduID app",
-    "Info": "You can deactivate your eduID app if you want to reinstall this app or if you have a new device.",
+    "TitleDelete": "Deactivate your govID app",
+    "Info": "You can deactivate your govID app if you want to reinstall this app or if you have a new device.",
     "RecoveryCode": "Recovery code",
-    "RecoveryCodeInfo": "Enter the <strong>recovery code</strong> you've saved during the eduID app registration.",
+    "RecoveryCodeInfo": "Enter the <strong>recovery code</strong> you've saved during the govID app registration.",
     "VerificationCode": "Send verification code",
     "CodeIncorrect": "Wrong recovery code",
     "Next": "Next",
     "DeactivateApp": "Deactivate",
     "SendSms": "Press next to send a SMS with a verification code to your phone number.",
-    "MaxAttempts": "Max attempts used. Please contact <a href=\"mailto:help@eduid.nl\">help@eduid.nl</a> for support"
+    "MaxAttempts": "Max attempts used. Please contact <a href=\"mailto:help@govid.nl\">help@govid.nl</a> for support"
   },
   "BackupCodes": {
     "Title": "Recovery method",
-    "Info": "You’ve installed and registered the eduID app. Want to change your recovery method? First, confirm your identity using the eduID app.",
+    "Info": "You’ve installed and registered the govID app. Want to change your recovery method? First, confirm your identity using the govID app.",
     "PhoneNumber": "Phone number",
     "StartTiqrAuthentication": "Change",
     "Code": "Code"
   },
   "UseApp": {
-    "Header": "Check your eduID app",
+    "Header": "Check your govID app",
     "Info": "We have sent a push-notification to your app, to check it's you trying to log in.",
-    "Scan": "Scan this QR code with your eduID app",
+    "Scan": "Scan this QR code with your govID app",
     "NoNotification": "No notification?",
     "QrCodeLink": "Create a QR-code",
     "QrCodePostfix": "and scan it.",
@@ -655,13 +655,13 @@ const en = {
     "OfflineLink": "Enter code",
     "OpenEduIDApp": "Open the app on this device",
     "Lost": "Lost your app?",
-    "LostLink": "Learn <a href=\"https://eduid.nl/help\" target=\"_blank\">how to register a new one</a>.",
+    "LostLink": "Learn <a href=\"https://govid.nl/help\" target=\"_blank\">how to register a new one</a>.",
     "TimeOut": "Session timeout",
     "TimeOutInfoFirst": "Your session timed out. Press this ",
     "TimeOutInfoLast": " to try again.",
     "TimeOutInfoLink": "link",
     "ResponseIncorrect": "The code is invalid.",
-    "SuspendedResult": "The verification from your eduID app failed. ",
+    "SuspendedResult": "The verification from your govID app failed. ",
     "AccountNotSuspended": "You can try again.",
     "AccountSuspended": "You'll have to wait {{minutes}} {{plural}} before you can try again.",
     "Minutes": "minutes",
@@ -669,30 +669,30 @@ const en = {
     "ConfirmSecondFactor": "Confirm 2nd factor"
   },
   "CreateFromInstitution": {
-    "Title": "Create an eduID from your institution",
-    "Header": "You are about to create an eduID that will be connected to your institution account.",
-    "AlreadyHaveAnEduID": "Already have an eduID account? <a href=\"{{location}}\">Login!</a>",
-    "Info": "When you proceed you will be asked to login at the institution you want to connect to your eduID. After a successful login you will come back here.",
+    "Title": "Create an govID from your institution",
+    "Header": "You are about to create an govID that will be connected to your institution account.",
+    "AlreadyHaveAnEduID": "Already have an govID account? <a href=\"{{location}}\">Login!</a>",
+    "Info": "When you proceed you will be asked to login at the institution you want to connect to your govID. After a successful login you will come back here.",
     "StartFlow": "Start registration",
-    "Welcome": "Your eduID has been created",
-    "WelcomeExisting": "Your eduID has been connected to your insitutional account"
+    "Welcome": "Your govID has been created",
+    "WelcomeExisting": "Your govID has been connected to your insitutional account"
   },
   "LinkFromInstitution": {
     "Header": "Hello {{name}}",
-    "Info": "You have successfully logged in at your institution. Please enter your personal email address now. This will be the email address eduID uses.",
+    "Info": "You have successfully logged in at your institution. Please enter your personal email address now. This will be the email address govID uses.",
     "Email": "Email address",
     "EmailPlaceholder": "e.g. user@gmail.com",
-    "EmailForbidden": "The creation of an eduID for this email address is denied. Please contact <a href=\"mailto:help@eduid.nl\">help@eduid.nl</a> if you think this email address is valid.",
+    "EmailForbidden": "The creation of an govID for this email address is denied. Please contact <a href=\"mailto:help@govid.nl\">help@govid.nl</a> if you think this email address is valid.",
     "EmailInUse1": "This email address is already in use.",
     "EmailInUse2": "Try another, or ",
-    "EmailInUse3": " connect with this eduID.",
+    "EmailInUse3": " connect with this govID.",
     "InvalidEmail": "Invalid email address",
     "InstitutionDomainNameWarning": "This looks like a school or work email. Use a <b>personal email</b>, because that one can still be used when you switch school or job.",
-    "InstitutionDomainNameWarning2": "We recommend using your personal email address for eduID.",
+    "InstitutionDomainNameWarning2": "We recommend using your personal email address for govID.",
     "AllowedDomainNamesError": "Domain name {{domain}} not allowed.",
-    "AllowedDomainNamesError2": "eduID is restricted to be used only for allowed domains.",
-    "AgreeWithTerms": "<span>I agree with <a tabindex='-1' href='https://eduid.nl/terms-of-use/' target='_blank'>the terms of service</a> and I've read <a tabindex='-1' href='https://eduid.nl/privacy' target='_blank'>the privacy policy</a>.</span>",
-    "RequestEduIdButton": "Make an eduID"
+    "AllowedDomainNamesError2": "govID is restricted to be used only for allowed domains.",
+    "AgreeWithTerms": "<span>I agree with <a tabindex='-1' href='https://govroam.nl/aansluiten/voorwaarden/' target='_blank'>the terms of service</a> and I've read <a tabindex='-1' href='https://govroam.nl/stichting-govroam/privacy/' target='_blank'>the privacy policy</a>.</span>",
+    "RequestEduIdButton": "Make an govID"
   },
   "PollFromInstitution": {
     "Header": "We will send you an email",
@@ -709,22 +709,22 @@ const en = {
     "MailResend": "Check your inbox again. We've sent another email with a link."
   },
   "Login": {
-    "RequestHeader": "Create eduID",
+    "RequestHeader": "Create govID",
     "RequestSubHeader": "Fill in your personal details below.",
-    "RequestSuccessHeader": "Your eduID has been created",
+    "RequestSuccessHeader": "Your govID has been created",
     "RequestSuccessInfo": "We have also sent you a confirmation email.",
     "RequestSuccessNext": "Next",
-    "RequestEduId": "No eduID yet?",
+    "RequestEduId": "No govID yet?",
     "RequestEduId2": "Create directly",
-    "RequestEduId3": "Create eduID",
+    "RequestEduId3": "Create govID",
     "LoginEduId": "Login",
-    "Whatis": "What is eduID?",
+    "Whatis": "What is govID?",
     "Header": "Log in",
     "HeaderSubTitle": "to continue to ",
-    "Header2": "Create an eduID",
+    "Header2": "Create an govID",
     "Trust": "Trust this computer",
     "LoginOptions": "Other options",
-    "LoginOptionsToolTip": "There are three ways to log in:</br><ol><li>You can receive an e-mail with a link</li><li>You can use a password. You must first set this up in your eduID.</li><li>You can use a passkey. You must first set this up in your eduID.</li></ol>",
+    "LoginOptionsToolTip": "There are three ways to log in:</br><ol><li>You can receive an e-mail with a link</li><li>You can use a password. You must first set this up in your govID.</li><li>You can use a passkey. You must first set this up in your govID.</li></ol>",
     "Email": "Your email address",
     "EmailPlaceholder": "e.g. user@gmail.com",
     "PasswordPlaceholder": "Password",
@@ -742,35 +742,35 @@ const en = {
     "UseMagicLinkNoWebAuthn": "Email a magic link.",
     "UseWebAuth": "Log in with a security key",
     "UseOr": "or",
-    "RequestEduIdButton": "Create an eduID",
+    "RequestEduIdButton": "Create an govID",
     "RememberMe": "Stay logged in",
     "Password": "Your password",
     "PasswordForgotten": "Forgot your password or prefer to log in with a link? ",
     "PasswordForgottenLink": "Receive an email to log in instantly.",
     "Login": "Login",
     "Create": "Create",
-    "NewTo": "New to eduID?",
+    "NewTo": "New to govID?",
     "CreateAccount": " Create an account.",
     "UseExistingAccount": "Use existing account",
     "InvalidEmail": "Invalid email",
     "RequiredAttribute": "{{attr}} is required",
     "EmailInUse1": "This email is already in use.",
     "EmailInUse2": "Try another, or ",
-    "EmailInUse3": " login with this eduID account.",
-    "EmailForbidden": "The creation of an eduID for this email address is denied. Please contact <a href=\"mailto:help@eduid.nl\">help@eduid.nl</a> if you think this email address is valid.",
-    "EmailNotFound1": "We could not find an eduID with that email address.",
+    "EmailInUse3": " login with this govID account.",
+    "EmailForbidden": "The creation of an govID for this email address is denied. Please contact <a href=\"mailto:help@govid.nl\">help@govid.nl</a> if you think this email address is valid.",
+    "EmailNotFound1": "We could not find an govID with that email address.",
     "EmailNotFound2": "Try another, or ",
-    "EmailNotFound3": "create a new eduID.",
+    "EmailNotFound3": "create a new govID.",
     "EmailOrPasswordIncorrect": "Email address or password are incorrect",
     "InstitutionDomainNameWarning": "This appears to be an email address from an educational or research institution. Note: if, in the future, you no longer study or work at this institution, you will lose access to this email address.",
-    "InstitutionDomainNameWarning2": "We recommend using your personal email address for eduID.",
+    "InstitutionDomainNameWarning2": "We recommend using your personal email address for govID.",
     "AllowedDomainNamesError": "E-mail address {{domain}} not allowed.",
-    "AllowedDomainNamesError2": "eduID is restricted to be used only for allowed e-mail addresses.",
+    "AllowedDomainNamesError2": "govID is restricted to be used only for allowed e-mail addresses.",
     "PasswordDisclaimer": "Make sure it's at least 15 characters long. Or at least 8 characters when including a number and an UpperCase letter.",
-    "AlreadyGuestAccount": "Already have an eduID?",
+    "AlreadyGuestAccount": "Already have an govID?",
     "UsePasswordLink": "Type a password anyway",
     "UseWebAuthnLink": "Or use a passkey",
-    "AgreeWithTerms": "<span>I agree with <a tabindex='-1' href='https://eduid.nl/terms-of-use/' target='_blank'>the terms of service</a> and I've read<a tabindex='-1' href='https://eduid.nl/privacy' target='_blank'>the privacy policy</a>.</span>",
+    "AgreeWithTerms": "<span>I agree with <a tabindex='-1' href='https://govroam.nl/aansluiten/voorwaarden/' target='_blank'>the terms of service</a> and I've read<a tabindex='-1' href='https://govroam.nl/stichting-govroam/privacy/' target='_blank'>the privacy policy</a>.</span>",
     "Next": "Next",
     "UseOtherAccount": "Use another account",
     "NoAppAccess": "No access to your app?",
@@ -788,7 +788,7 @@ const en = {
     "NoLogin": "Still not able to login?",
     "Learn": "Learn how to",
     "LearnLink": "recover your acccount",
-    "UseApp": "Use the <strong>eduID app</strong> to log in with your mobile device.",
+    "UseApp": "Use the <strong>govID app</strong> to log in with your mobile device.",
     "UseWebAuthn": "Use your <strong>passkey</strong>.",
     "UseLink": "Get a <strong>link</strong> sent to your inbox.",
     "UsePassword": "Use <strong>a password</strong>.",
@@ -818,7 +818,7 @@ const en = {
   },
   "Confirm": {
     "Header": "Success!",
-    "Thanks": "Your eduID has been created. Proceed to your destination."
+    "Thanks": "Your govID has been created. Proceed to your destination."
   },
   "ConfirmStepup": {
     "Header": "Thanks!",
@@ -828,7 +828,7 @@ const en = {
   "Stepup": {
     "Header": "Almost there",
     "Info": "To continue to <strong>{{name}}</strong>, just complete the following:",
-    "Link": "Verify this via SURFconext",
+    "Link": "Verify this via govconext",
     "LinkExternalValidation": "Verify this via ReadID"
   },
   "Success": {
@@ -840,7 +840,7 @@ const en = {
     "CodeTitle": "Your code is invalid",
     "Info": "The link you used is either expired or has already been used.",
     "CodeInfo": "The code you used is either expired or has already been used.",
-    "Back": "Go to eduid.nl"
+    "Back": "Go to govid.nl"
   },
   "MaxAttempt": {
     "Title": "Maximum attempts reached",
@@ -848,7 +848,7 @@ const en = {
   },
   "WebAuthn": {
     "Info": "Add security key",
-    "BrowserPrompt": "Press the button below to add a security key to your eduID. Please follow the instructions given by your browser.",
+    "BrowserPrompt": "Press the button below to add a security key to your govID. Please follow the instructions given by your browser.",
     "Start": "Start",
     "Header": "Log in with a passkey",
     "Explanation": "Your device will open a new window. Follow the instructions there to log in.",
@@ -870,21 +870,21 @@ const en = {
   },
   "AffiliationMissing": {
     "Header": "Account is connected, but…",
-    "Info": "Your eduID is successfully connected, however the institution you choose did not provide the correct affiliation.",
+    "Info": "Your govID is successfully connected, however the institution you choose did not provide the correct affiliation.",
     "Proceed": "You can try to connect to another institution or proceed to {{name}}.",
     "ProceedLink": "Proceed",
     "RetryLink": "Retry"
   },
   "ValidNameMissing": {
     "Header": "Account is connected, but…",
-    "Info": "Your eduID is successfully connected, however the institution you choose did not provide a valid name.",
+    "Info": "Your govID is successfully connected, however the institution you choose did not provide a valid name.",
     "Proceed": "You can try to connect to another institution or proceed to {{name}}.",
     "ProceedLink": "Proceed",
     "RetryLink": "Retry"
   },
   "IapAssuranceMissing": {
     "Header": "Account is connected, but…",
-    "Info": "Your eduID is successfully connected, however the institution you choose did not provide the required {{level}} level of assurance.",
+    "Info": "Your govID is successfully connected, however the institution you choose did not provide the required {{level}} level of assurance.",
     "LevelHigh": "High",
     "LevelMedium": "Medium",
     "Proceed": "You can try to verify your identity via another trusted party or proceed to {{name}}.",
@@ -893,47 +893,47 @@ const en = {
   },
   "StepUpExplanation": {
     "Info": " ",
-    "Linked_institution": "Your eduID must be connected to an official institution where you are a student.",
+    "Linked_institution": "Your govID must be connected to an official institution where you are a student.",
     "Validate_names": "Your first name and last name must be verified by an official party.",
     "Validate_names_external": "Your identity must be verified by a trusted party.",
-    "Affiliation_student": "You need to prove that you are enrolled in education. You can do this by connecting your eduID to an official institution.",
-    "Profile_mfa": "You must log in using the eduID app for multi-factor authentication.",
-    "Any_link": "Your eduID account must be linked to a trusted party, such as your institution, bank or eHerkenning."
+    "Affiliation_student": "You need to prove that you are enrolled in education. You can do this by connecting your govID to an official institution.",
+    "Profile_mfa": "You must log in using the govID app for multi-factor authentication.",
+    "Any_link": "Your govID account must be linked to a trusted party, such as your institution, bank or eHerkenning."
   },
   "StepUpVerification": {
     "Info": " ",
-    "Linked_institution": "Your eduID is connected to an official party.",
+    "Linked_institution": "Your govID is connected to an official party.",
     "Validate_names": "Your first name and last name are verified by an official party.",
     "Validate_names_external": "Your identity is verified by a trusted party.",
-    "Affiliation_student": "You have proven that you are following education by connecting your eduID account to an official party.",
-    "Profile_mfa": "You have successfully logged in using the eduID app with multi-factor authentication.",
-    "Any_link": "Your eduID account is linked to a trusted party."
+    "Affiliation_student": "You have proven that you are following education by connecting your govID account to an official party.",
+    "Profile_mfa": "You have successfully logged in using the govID app with multi-factor authentication.",
+    "Any_link": "Your govID account is linked to a trusted party."
   },
   "NudgeApp": {
-    "New": "Your eduID has been created",
+    "New": "Your govID has been created",
     "Header": "Want to log in quicker and more secure next time?",
-    "Info": "The <strong>eduID app</strong> allows you to log in extra securely, without needing a password. Installing the app is quick and easy.",
+    "Info": "The <strong>govID app</strong> allows you to log in extra securely, without needing a password. Installing the app is quick and easy.",
     "No": "No, thanks",
     "NoLink": "/proceed",
     "Yes": "Download app",
     "YesLink": "/eduid-app"
   },
   "AppRequired": {
-    "Header": "Log in with the eduID app",
-    "Info": "Log in with the eduID app to ensure your identity.",
-    "Info2": "The <strong>eduID app</strong> allows you to log in extra securely, without needing a password. Installing the app is quick and easy. Please press <strong>Proceed</strong> for the next step.",
+    "Header": "Log in with the govID app",
+    "Info": "Log in with the govID app to ensure your identity.",
+    "Info2": "The <strong>govID app</strong> allows you to log in extra securely, without needing a password. Installing the app is quick and easy. Please press <strong>Proceed</strong> for the next step.",
     "Cancel": "/cancel",
     "No": "I refuse",
     "YesLink": "/proceed",
     "Yes": "Proceed",
-    "Warning": "We discourage to log in without the eduID app. The service {{service}} will not receive your attributes.",
-    "WarningTitle": "Get the eduID app",
-    "ConfirmLabel": "Get the eduID app",
+    "Warning": "We discourage to log in without the govID app. The service {{service}} will not receive your attributes.",
+    "WarningTitle": "Get the govID app",
+    "ConfirmLabel": "Get the govID app",
     "CancelLabel": "I still refuse"
   },
   "SubContent": {
     "WarningTitle": "Are you sure?",
-    "Warning": "The service you're logging into has explicitly requested you log in using the eduID app. If you log in with a different method, this application might not work correctly or not allow you access.",
+    "Warning": "The service you're logging into has explicitly requested you log in using the govID app. If you log in with a different method, this application might not work correctly or not allow you access.",
     "ConfirmLabel": "Change login option anyway",
     "CancelLabel": "Log in with the App"
   },
@@ -941,14 +941,14 @@ const en = {
     "SetupBiometrics": "Set up biometric login",
     "Skip": "Skip this",
     "BiometricsApproval": "Biometric approval",
-    "BiometricsExplain": "Do you want to use biometric login to access the eduID app more easily?",
+    "BiometricsExplain": "Do you want to use biometric login to access the govID app more easily?",
     "BiometricsExplainBoldPart": "biometrics",
     "BiometricsPrompt": "Using biometric login",
     "SkipAlertTitle": "Proceed without using biometric login?",
     "SkipAlertText": "This permanently disables this feature",
     "FirstPinScreenSelectTitle": "Select a PIN code",
     "PinScreenEnterTitle": "Enter your PIN code",
-    "FirstPinScreenText": "You need a PIN code to use eduID.",
+    "FirstPinScreenText": "You need a PIN code to use govID.",
     "SecondPinScreenSelectTitle": "Repeat your PIN code",
     "SecondPinScreenText": "Please enter your PIN code again",
     "VerifyPinScreenText": "Enter the PIN code and press OK",
@@ -967,7 +967,7 @@ const en = {
     "EnterSixDigitCode": "Enter the SMS code you received. It consists of 6 digits.",
     "SixDigitCode": "six-digit",
     "Authenticate": "Authenticate",
-    "AuthenticateForUseTitle": "Enter your PIN code to verify your identity with eduID."
+    "AuthenticateForUseTitle": "Enter your PIN code to verify your identity with govID."
   },
   "Generic": {
     "RequestError": {
@@ -977,13 +977,13 @@ const en = {
     }
   },
   "WelcomeToApp": {
-    "Title": "Welcome! You can use the eduID app for",
+    "Title": "Welcome! You can use the govID app for",
     "Quickly": {
       "Text": "to educational services",
       "Highlight": "Logging in quickly"
     },
     "ViewWhat": {
-      "Text": "your eduID eduID shares with these services",
+      "Text": "your govID govID shares with these services",
       "Highlight": "Managing the data"
     },
     "VerifyYour": {
@@ -992,18 +992,18 @@ const en = {
     },
     "GotItButton": "OK, got it",
     "ReturnBrowserTitle": "Return to your web browser",
-    "ReturnBrowserText": "Continue in your browser to finish the connection of this app to your eduID"
+    "ReturnBrowserText": "Continue in your browser to finish the connection of this app to your govID"
   },
   "CreateEduID": {
     "ErrorCreateFailed": {
-      "Title": "Could not create your eduID account",
+      "Title": "Could not create your govID account",
       "Message": "Something went wrong while creating your account. Please try again."
     },
     "LandingPage": {
       "MainText": "Verify who you are in the field of education and research",
       "SignInButton": "Log in",
       "ScanQrButton": "Scan QR code",
-      "NoEduIdButton": "I don't have an eduID"
+      "NoEduIdButton": "I don't have an govID"
     },
     "FirstTimeDialog": {
       "MainTextPoint1": "Your full name, verified by an official party",
@@ -1011,15 +1011,15 @@ const en = {
       "MainTextPoint3": "Your current institution"
     },
     "Explanation": {
-      "MainTitleLabel": "Don't have an eduID yet?",
-      "MainExplanationText": "eduID is an account for verifying your identity with Dutch education and research institutions. It is yours and not owned by the institutions.\n\n• Log in to various services connected to SURFconext.\n• You can create an eduID even if you don’t yet have an account with an educational institution.\n• eduID is valid for your entire life, even after you graduate.\n",
-      "CreateEduidButton": "Create a new eduID"
+      "MainTitleLabel": "Don't have an govID yet?",
+      "MainExplanationText": "govID is an account for verifying your identity with Dutch education and research institutions. It is yours and not owned by the institutions.\n\n• Log in to various services connected to govconext.\n• You can create an govID even if you don’t yet have an account with an educational institution.\n• govID is valid for your entire life, even after you graduate.\n",
+      "CreateEduidButton": "Create a new govID"
     },
     "Create": {
-      "MainTitleLabel": "Create a new eduID"
+      "MainTitleLabel": "Create a new govID"
     },
     "Created": {
-      "MainTitleLabel": "Your eduID has been created",
+      "MainTitleLabel": "Your govID has been created",
       "MainText": "All you need to do now is set a PIN code to use the app securely. Tip: also add a phone number in case you forget the code."
     },
     "EnterPersonalInfo": {
@@ -1030,14 +1030,14 @@ const en = {
     "EnterPhoneNumber": {
       "PhoneFieldTitle": "Enter your phone number",
       "PhoneFieldPlaceholder": "0612345678",
-      "MainText": "Having trouble logging in to eduID via the app or email? You can also log in with an SMS code.\n\nWhich phone number would you like to use for this?\n",
+      "MainText": "Having trouble logging in to govID via the app or email? You can also log in with an SMS code.\n\nWhich phone number would you like to use for this?\n",
       "BoldRange": "34",
       "VerifyPhoneNumber": "Send SMS code"
     },
     "AddInstitution": {
       "MainTitle": "Your educational institution has been successfully connected",
       "MainTitleBoldPart": "Your educational institution",
-      "MainText": "The following information has been added to your eduID and can now be shared with other services:"
+      "MainText": "The following information has been added to your govID and can now be shared with other services:"
     }
   },
   "RegEXError": {
@@ -1073,7 +1073,7 @@ const en = {
     },
     "EmailInUse": {
       "Title": "E-mail address already in use",
-      "Description": "There is already an eduID connected to this e-mail address"
+      "Description": "There is already an govID connected to this e-mail address"
     },
     "ForbiddenDomainTitle": "Forbidden domain",
     "ForbiddenDomainText": "The e-mail address you specified may not be used",
@@ -1123,12 +1123,12 @@ const en = {
   },
   "VerifyIdentity": {
     "TitleHasInternalLink": "Add an institution",
-    "SubtitleHasInternalLink": "By adding an educational or research institution, you prove to eduID that you are a student or employee of that institution.",
+    "SubtitleHasInternalLink": "By adding an educational or research institution, you prove to govID that you are a student or employee of that institution.",
     "Title": {
       "FirstLine": "Confirm your identity",
       "SecondLine": "Quick and easy"
     },
-    "Subtitle": "Select a method to confirm who you are. Your first name, surname, and possibly your date of birth will be added to your eduID afterwards.",
+    "Subtitle": "Select a method to confirm who you are. Your first name, surname, and possibly your date of birth will be added to your govID afterwards.",
     "VerifyViaDutchInstitution": {
       "Title": "<strong>Do you own</strong> an account at a Dutch educational or research institute?",
       "TitleHasInternalLink": "Add your institution by logging in",
@@ -1149,7 +1149,7 @@ const en = {
     "VisitSupport": {
       "Full": "Can’t use these methods? Visit our Help page.",
       "HighlightedPart": "Help page",
-      "Link": "https://eduid.nl/help-en/"
+      "Link": "https://govid.nl/help-en/"
     }
   },
   "SelectYourBank": {
@@ -1167,8 +1167,8 @@ const en = {
   },
   "LinkingSuccess": {
     "Title": "Your personal info",
-    "Subtitle": "The following information has been added to your eduID and can now be shared.",
-    "SubtitlePreferInstitution": "We also received new information. Do you want to use this for your eduID?",
+    "Subtitle": "The following information has been added to your govID and can now be shared.",
+    "SubtitlePreferInstitution": "We also received new information. Do you want to use this for your govID?",
     "Button": {
       "Continue": "Continue",
       "YesPlease": "Yes please",
@@ -1192,12 +1192,12 @@ const en = {
   },
   "ServiceDesk": {
     "ConfirmIdentityHeader": "You need to manually confirm your identity",
-    "ConfirmIdentity": "You must confirm your identity at one of our eduID Service Desks.\"",
+    "ConfirmIdentity": "You must confirm your identity at one of our govID Service Desks.\"",
     "StepsHeader": "Follow these steps:",
     "Step1": "Enter your full name as it appears on your ID (first and last name).",
     "Step2": "Generate a personal verification code.",
-    "Step3": "Present your code and ID to an eduID Service Desk. They will verify your identity manually.\"",
-    "RedirectWarning": "We will redirect you to another website to enter your name. You won’t be able to log in to <strong>{{service}}</strong> immediately afterward; you will first need to contact a eduID Service Desk.",
+    "Step3": "Present your code and ID to an govID Service Desk. They will verify your identity manually.\"",
+    "RedirectWarning": "We will redirect you to another website to enter your name. You won’t be able to log in to <strong>{{service}}</strong> immediately afterward; you will first need to contact a govID Service Desk.",
     "AcceptedIds": "Accepted IDs:",
     "Passports": "Passports",
     "Eea": "EEA<sup>*</sup> ID cards",
@@ -1224,14 +1224,14 @@ const en = {
       "TypoPrefix": "Made a typo? ",
       "TypoLink": "Edit your details",
       "Todo": "What's next?",
-      "TodoDetails": "Schedule an appointment with an eduID Service Desk (online or in person). During your appointment, show your verification code and ID.",
-      "ServiceDesks": "Show eduID Service Desks",
-      "ServiceDesksLocations": "https://eduID.nl/servicedesk-en",
+      "TodoDetails": "Schedule an appointment with an govID Service Desk (online or in person). During your appointment, show your verification code and ID.",
+      "ServiceDesks": "Show govID Service Desks",
+      "ServiceDesksLocations": "https://govID.nl/servicedesk-en",
       "Back": "Back to overview",
       "Rethink": "Want to prove your identity another way? Make sure to delete your verification code first.",
       "DeleteControlCode": "Delete verification code",
       "DeletedControlCode": "Verification code deleted",
-      "Banner": "Verify your identity at an eduID Service Desk by presenting your ID and verification code.",
+      "Banner": "Verify your identity at an govID Service Desk by presenting your ID and verification code.",
       "ShowCode": "Show code",
       "ValidityCode": "Your code is valid for {{nbr}} more days.",
       "CantUse": "I can't use any of the above methods"
@@ -1261,16 +1261,16 @@ const en = {
     "CodeHasBeenResent": "The code has been resent to your email address."
   },
   "login": {
-    "requestEduId": "No eduID?",
+    "requestEduId": "No govID?",
     "requestEduId2": "Create one!",
     "loginEduId": "Login!",
-    "whatis": "What is eduID?",
-    "header": "Sign in with eduID",
+    "whatis": "What is govID?",
+    "header": "Sign in with govID",
     "headerSubTitle": "to continue to ",
-    "header2": "Request your eduID",
+    "header2": "Request your govID",
     "trust": "Trust this computer",
     "loginOptions": "Other sign-in options",
-    "loginOptionsToolTip": "We offer 3 ways to sign-in:</br><ol><li>You can receive a magic link sent to your email address.</li><li>You can use a password. You must first set this up in My eduID.</li><li>You can use a security key. You must first set this up in My eduID.</li></ol>",
+    "loginOptionsToolTip": "We offer 3 ways to sign-in:</br><ol><li>You can receive a magic link sent to your email address.</li><li>You can use a password. You must first set this up in My govID.</li><li>You can use a security key. You must first set this up in My govID.</li></ol>",
     "email": "Your email address",
     "emailPlaceholder": "e.g. user@gmail.com",
     "passwordPlaceholder": "Password",
@@ -1287,7 +1287,7 @@ const en = {
     "useWebAuth": "Sign in with a security key",
     "useOr": "or",
     // Unused translation
-    "requestEduIdButton": "Request your eduID",
+    "requestEduIdButton": "Request your govID",
     // Unused translation
     "rememberMe": "Stay logged in",
     // Unused translation
@@ -1301,7 +1301,7 @@ const en = {
     // Unused translation
     "create": "Create",
     // Unused translation
-    "newTo": "New to eduID?",
+    "newTo": "New to govID?",
     // Unused translation
     "createAccount": " Create an account.",
     // Unused translation
@@ -1315,35 +1315,35 @@ const en = {
     // Unused translation
     "emailInUse2": "Try another, or ",
     // Unused translation
-    "emailInUse3": " login with this eduID account.",
+    "emailInUse3": " login with this govID account.",
     // Unused translation
-    "emailForbidden": "The creation of an eduID account for this email-domain is denied, please contact <a href=\"mailto:help@eduid.nl\">help@eduid.nl</a> if you think this email-domain is valid.",
+    "emailForbidden": "The creation of an govID account for this email-domain is denied, please contact <a href=\"mailto:help@govid.nl\">help@govid.nl</a> if you think this email-domain is valid.",
     // Unused translation
-    "emailNotFound1": "We could not find an eduID with that email.",
+    "emailNotFound1": "We could not find an govID with that email.",
     // Unused translation
     "emailNotFound2": "Try another, or ",
     // Unused translation
-    "emailNotFound3": "create a new eduID account.",
+    "emailNotFound3": "create a new govID account.",
     // Unused translation
     "emailOrPasswordIncorrect": "Email or password are incorrect",
     // Unused translation
     "institutionDomainNameWarning": "It looks like you entered an institutional email address. Please note that when you no longer study at or work for that institution, you can no longer use that email address.",
     // Unused translation
-    "institutionDomainNameWarning2": "We recommend using your personal email address for eduID.",
+    "institutionDomainNameWarning2": "We recommend using your personal email address for govID.",
     // Unused translation
     "allowedDomainNamesError": "Domain name {{domain}} not allowed.",
     // Unused translation
-    "allowedDomainNamesError2": "eduID is restricted to be used only for allowed domains.",
+    "allowedDomainNamesError2": "govID is restricted to be used only for allowed domains.",
     // Unused translation
     "passwordDisclaimer": "Make sure it's at least 15 characters long OR at least 8 characters when including a number and an UpperCase letter.",
     // Unused translation
-    "alreadyGuestAccount": "Already have an eduID?",
+    "alreadyGuestAccount": "Already have an govID?",
     // Unused translation
     "usePasswordLink": "Type a password anyway",
     // Unused translation
     "useWebAuthnLink": "Or use a security key",
     // Unused translation
-    "agreeWithTerms": "<span>I agree with <a tabindex='-1' href='https://eduid.nl/terms-of-use/' target='_blank'>the terms of service.</a> I also understand <a tabindex='-1' href='https://eduid.nl/privacy_policy/' target='_blank'>the privacy policy</a>.</span>",
+    "agreeWithTerms": "<span>I agree with <a tabindex='-1' href='https://govroam.nl/aansluiten/voorwaarden/' target='_blank'>the terms of service.</a> I also understand <a tabindex='-1' href='https://govroam.nl/stichting-govroam/privacy/' target='_blank'>the privacy policy</a>.</span>",
     // Unused translation
     "next": "Next",
     // Unused translation
@@ -1367,7 +1367,7 @@ const en = {
     "noLogin": "Still not able to login?",
     "learn": "Learn how to",
     "learnLink": "recover your acccount",
-    "useApp": "Use the <strong>eduID app</strong> to sign in with your mobile device.",
+    "useApp": "Use the <strong>govID app</strong> to sign in with your mobile device.",
     "useWebAuthn": "Use your <strong>security key</strong>.",
     "useCode": "Get a <strong>one time code</strong> sent to your inbox.",
     "usePassword": "Use <strong>a password</strong>."
@@ -1394,7 +1394,7 @@ const en = {
   },
   "confirm": {
     "header": "Success!",
-    "thanks": "Your eduID account has been created. Proceed to your destination."
+    "thanks": "Your govID account has been created. Proceed to your destination."
   },
   "confirmStepup": {
     "header": "Thanks!",
@@ -1419,71 +1419,71 @@ const en = {
   "redirectMobileApp": {
     "account-linked": {
       "title": "Account linked!",
-      "info": "Your institutional account has been linked, click the button below to open your new account in the eduID app.",
-      "infoDesktop": "Your institutional account has been linked, scan the code below below to open your new account in the eduID app."
+      "info": "Your institutional account has been linked, click the button below to open your new account in the govID app.",
+      "infoDesktop": "Your institutional account has been linked, scan the code below below to open your new account in the govID app."
     },
     "add-password": {
       "title": "New password requested!",
-      "info": "To add your new password, click the button below to open eduID app.",
-      "infoDesktop": "To add your new password, scan the code below to open eduID app."
+      "info": "To add your new password, click the button below to open govID app.",
+      "infoDesktop": "To add your new password, scan the code below to open govID app."
     },
     "created": {
       "title": "Account created!",
-      "info": "Your account has been created, click the button below to open your new account in the eduID app.",
-      "infoDesktop": "Your account has been created, scan the code below to open your new account in the eduID app."
+      "info": "Your account has been created, click the button below to open your new account in the govID app.",
+      "infoDesktop": "Your account has been created, scan the code below to open your new account in the govID app."
     },
     "eppn-already-linked": {
       "title": "EPPN already linked!",
-      "info": "Your account has not been linked, click the button below to open the eduID app.",
-      "infoDesktop": "Your account has not been linked, scan the code below to open the eduID app."
+      "info": "Your account has not been linked, click the button below to open the govID app.",
+      "infoDesktop": "Your account has not been linked, scan the code below to open the govID app."
     },
     "subject-already-linked": {
       "title": "Subject already linked!",
-      "info": "Your account has not been verified, click the button below to open the eduID app.",
-      "infoDesktop": "Your account has not been verified, scan the code below to open the eduID app."
+      "info": "Your account has not been verified, click the button below to open the govID app.",
+      "infoDesktop": "Your account has not been verified, scan the code below to open the govID app."
     },
     "expired": {
       "title": "Session expired!",
-      "info": "Your account has not been linked, click the button below to open the eduID app.",
-      "infoDesktop": "Your account has not been linked, scan the code below to open the eduID app."
+      "info": "Your account has not been linked, click the button below to open the govID app.",
+      "infoDesktop": "Your account has not been linked, scan the code below to open the govID app."
     },
     "fallback": {
-      "title": "eduID app!",
-      "info": "You have opened a link to the eduID app in the browser, click the button below to open eduID app.",
-      "infoDesktop": "You have opened a link to the eduID app in the browser, scan the code below to open eduID app."
+      "title": "govID app!",
+      "info": "You have opened a link to the govID app in the browser, click the button below to open govID app.",
+      "infoDesktop": "You have opened a link to the govID app in the browser, scan the code below to open govID app."
     },
     "reset-password": {
       "title": "Reset password requested!",
-      "info": "To reset your password, click the button below to open eduID app.",
-      "infoDesktop": "To reset your password, scan the code below to open eduID app."
+      "info": "To reset your password, click the button below to open govID app.",
+      "infoDesktop": "To reset your password, scan the code below to open govID app."
     },
     "security": {
       "title": "Security!",
-      "info": "To view and update your security settings, click the button below to open eduID app.",
-      "infoDesktop": "To view and update your security settings, scan the code below to open eduID app."
+      "info": "To view and update your security settings, click the button below to open govID app.",
+      "infoDesktop": "To view and update your security settings, scan the code below to open govID app."
     },
     "update-email": {
       "title": "New email confirmed!",
-      "info": "To finalize your email update, click the button below to open eduID app.",
-      "infoDesktop": "To finalize your email update, scan the code below to open eduID app."
+      "info": "To finalize your email update, click the button below to open govID app.",
+      "infoDesktop": "To finalize your email update, scan the code below to open govID app."
     },
     "external-account-linked": {
       "title": "External Account linked!",
-      "info": "Your external account has been linked, click the button below to open your new account in the eduID app.",
-      "infoDesktop": "Your external account has been linked, scan the code below to open your new account in the eduID app."
+      "info": "Your external account has been linked, click the button below to open your new account in the govID app.",
+      "infoDesktop": "Your external account has been linked, scan the code below to open your new account in the govID app."
     },
     "external-account-linked-error": {
       "title": "External account error!",
-      "info": "Your external account has not been verified, click the button below to open the eduID app.",
-      "infoDesktop": "Your external account has not been verified, scan the code below to open the eduID app."
+      "info": "Your external account has not been verified, click the button below to open the govID app.",
+      "infoDesktop": "Your external account has not been verified, scan the code below to open the govID app."
     },
-    "proceedLink": "Go to eduID app",
-    "qrCodeLink": "Scan to go to eduID app"
+    "proceedLink": "Go to govID app",
+    "qrCodeLink": "Scan to go to govID app"
   },
   "expired": {
     "title": "Expired magic link",
     "info": "The magic link you used is either expired or has already been used.",
-    "back": "Go to eduid.nl"
+    "back": "Go to govid.nl"
   },
   "maxAttempt": {
     "title": "Maximum attempts reached",
@@ -1495,7 +1495,7 @@ const en = {
   },
   "webAuthn": {
     "info": "Add security key",
-    "browserPrompt": "Click the button below to add a security key to your eduID account. Please follow the instructions given by your browser.",
+    "browserPrompt": "Click the button below to add a security key to your govID account. Please follow the instructions given by your browser.",
     "start": "Start",
     "header": "Sign in with a security key",
     "explanation": "Your device will open a security window. Follow the instructions there to sign in.",
@@ -1511,9 +1511,9 @@ const en = {
     "passwordIncorrect": "Password is incorrect"
   },
   "useApp": {
-    "header": "Check your eduID app",
+    "header": "Check your govID app",
     "info": "We have sent a push-notification to your app, to verify it's you trying to sign in.",
-    "scan": "Scan this QR code with your eduID app",
+    "scan": "Scan this QR code with your govID app",
     "noNotification": "No notification?",
     "qrCodeLink": "Create a QR-code",
     "qrCodePostfix": "and scan it.",
@@ -1521,7 +1521,7 @@ const en = {
     "offlineLink": "one time code.",
     "openEduIDApp": "Open the app on this device",
     "lost": "Lost your app?",
-    "lostLink": "Learn <a href=\"https://eduid.nl/help\" target=\"_blank\">how to register a new one</a>.",
+    "lostLink": "Learn <a href=\"https://govid.nl/help\" target=\"_blank\">how to register a new one</a>.",
     "timeOut": "Session timeout",
     "timeOutInfoFirst": "Your session timed out. Click this ",
     "timeOutInfoLast": " to try again.",
@@ -1534,7 +1534,7 @@ const en = {
     // Unused translation
     "responseIncorrect": "The response is invalid.",
     // Unused translation
-    "suspendedResult": "The verification from your eduID app failed. ",
+    "suspendedResult": "The verification from your govID app failed. ",
     // Unused translation
     "accountNotSuspended": "You can try again.",
     // Unused translation
@@ -1545,16 +1545,16 @@ const en = {
     "minute": "minute"
   },
   "enrollApp": {
-    "header": "Finish setup in the eduID app"
+    "header": "Finish setup in the govID app"
   },
   "recovery": {
     "header": "Set up a recovery method",
-    "info": "If you can't access eduID with the app or via email, you can use a recovery method to sign in to your eduID account.",
+    "info": "If you can't access govID with the app or via email, you can use a recovery method to sign in to your govID account.",
     "methods": "The following method is available.",
     "backupCode": "Request a recovery code.",
     "backupCodeInfo": "The code can be used to sign in with.",
     "save": "Save the code somewhere safe.",
-    "active": "This code is active now, but you can generate a new code within My-eduID anytime.",
+    "active": "This code is active now, but you can generate a new code within My-govID anytime.",
     "copy": "Copy the code",
     "copied": "Copied",
     "continue": "My code is safe. Continue",
@@ -1563,7 +1563,7 @@ const en = {
     "finalizedRegistrationExplanation": "You are not allowed to register a phone number, as you already have an existing backup code as recovery method.",
     "finalizedRegistrationBackupCode": "Your recovery code is: ",
     "next": "Proceed",
-    "backButtonWarning": "Your eduID app is successfully added to your account. You are not allowed to change your recovery code using the back button.",
+    "backButtonWarning": "Your govID app is successfully added to your account. You are not allowed to change your recovery code using the back button.",
     "backButtonWarningTitle": "Back button not recommended",
     "backButtonWarningConfirmation": "Ok"
   },
@@ -1580,7 +1580,7 @@ const en = {
   },
   "congrats": {
     "header": "Success",
-    "info": "You can now use the eduID app to quickly login to applications which require you to login with your eduID.",
+    "info": "You can now use the govID app to quickly login to applications which require you to login with your govID.",
     "next": "Onwards to {{name}}"
   },
   "webAuthnTest": {
@@ -1590,72 +1590,72 @@ const en = {
   },
   "affiliationMissing": {
     "header": "Account linked, but...",
-    "info": "Your eduID is successfully linked, however the institution you choose did not provide an affiliation.",
+    "info": "Your govID is successfully linked, however the institution you choose did not provide an affiliation.",
     "proceed": "You can try to link to another institution or proceed to {{name}}.",
     "proceedLink": "Proceed",
     "retryLink": "Retry"
   },
   "eppnAlreadyLinked": {
     "header": "Account not linked!",
-    "info": "Your eduID could not be linked. The trusted account with which you just logged in, is already linked to a different eduID account: {{email}}.",
+    "info": "Your govID could not be linked. The trusted account with which you just logged in, is already linked to a different govID account: {{email}}.",
     "proceed": "You can try to link to another institution or proceed to {{name}}.",
     "proceedLink": "Proceed",
     "retryLink": "Retry"
   },
   "attributeMissing": {
     "header": "Account not linked!",
-    "info": "Your eduID could not be linked. The trusted account with which you just logged in, did not provide and EPPN.",
+    "info": "Your govID could not be linked. The trusted account with which you just logged in, did not provide and EPPN.",
     "proceed": "You can try to link to another institution or proceed to {{name}}.",
     "proceedLink": "Proceed",
     "retryLink": "Retry"
   },
   "subjectAlreadyLinked": {
     "header": "Account not verified!",
-    "info": "Your eduID could not be verified. The external account with which you just logged in, is already linked to a different eduID account: {{subjectId}}.",
+    "info": "Your govID could not be verified. The external account with which you just logged in, is already linked to a different govID account: {{subjectId}}.",
     "proceed": "You can try to verify your account again or proceed to {{name}}.",
     "proceedLink": "Proceed",
     "retryLink": "Retry"
   },
   "externalAccountLinkedError": {
     "header": "Account not verified!",
-    "info": "Your eduID could not be verified. The trusted party you selected returned an error."
+    "info": "Your govID could not be verified. The trusted party you selected returned an error."
   },
   "validNameMissing": {
     "header": "Account linked, but...",
-    "info": "Your eduID is successfully linked, however the institution you choose did not provide a valid name.",
+    "info": "Your govID is successfully linked, however the institution you choose did not provide a valid name.",
     "proceed": "You can try to link to another institution or proceed to {{name}}.",
     "proceedLink": "Proceed",
     "retryLink": "Retry"
   },
   "stepUpExplanation": {
     "info": " ",
-    "linked_institution": "Your eduID account must be linked to a trusted party.",
+    "linked_institution": "Your govID account must be linked to a trusted party.",
     "validate_names": "Your first name and last name must be verified by a trusted party.",
     "validate_names_external": "Your identity must be verified by a trusted party.",
-    "affiliation_student": "You must prove that you are following education by linking your eduID account to a trusted party."
+    "affiliation_student": "You must prove that you are following education by linking your govID account to a trusted party."
   },
   "stepUpVerification": {
     "info": " ",
-    "linked_institution": "Your eduID account is linked to a trusted party.",
+    "linked_institution": "Your govID account is linked to a trusted party.",
     "validate_names": "Your first name and last name are verified by a trusted party.",
     "validate_names_external": "Your identity is verified by a trusted party.",
-    "affiliation_student": "You have proven that you are following education by linking your eduID account to a trusted party."
+    "affiliation_student": "You have proven that you are following education by linking your govID account to a trusted party."
   },
   "nudgeApp": {
-    "new": "Your eduID account has been created!",
+    "new": "Your govID account has been created!",
     "header": "Want to sign in quicker and more secure next time?",
-    "info": "Get the <strong>eduID app</strong> and securely sign in without passwords or accessing your email. It will only take a minute.",
+    "info": "Get the <strong>govID app</strong> and securely sign in without passwords or accessing your email. It will only take a minute.",
     "no": "No thanks",
     "noLink": "/proceed",
     "yes": "Get it now",
     "yesLink": "/eduid-app"
   },
   "getApp": {
-    "header": "Download the eduID app",
-    "info": "Download and install <a href=\"https://eduid.nl/help\" target=\"_blank\">the eduID app</a> (issued by SURF) on your mobile device.",
+    "header": "Download the govID app",
+    "info": "Download and install <a href=\"https://govid.nl/help\" target=\"_blank\">the govID app</a> (issued by SURF) on your mobile device.",
     "google": "https://play.google.com/store/apps/details?id=nl.eduid",
     "apple": "https://apps.apple.com/nl/app/eduid/id1600756434",
-    "after": "When you've downloaded the eduID app on your phone, come back here and click next.",
+    "after": "When you've downloaded the govID app on your phone, come back here and click next.",
     "back": "Back",
     "next": "Next"
   },
@@ -1679,21 +1679,21 @@ const en = {
     "confirm": "Confirm"
   },
   "appRequired": {
-    "header": "Login with the eduID app",
-    "info": "Login with the eduID app to ensure your identity.",
-    "info2": "Get the <strong>eduID app</strong> and securely sign in without passwords or accessing your email. It will only take a minute. Please click <strong>Proceed</strong> for the next step.",
+    "header": "Login with the govID app",
+    "info": "Login with the govID app to ensure your identity.",
+    "info2": "Get the <strong>govID app</strong> and securely sign in without passwords or accessing your email. It will only take a minute. Please click <strong>Proceed</strong> for the next step.",
     "cancel": "/cancel",
     "no": "I refuse",
     "yesLink": "/proceed",
     "yes": "Proceed",
-    "warning": "Login without the eduID app is not allowed. You will not be able to log in to {{service}}.",
-    "warningTitle": "Get the eduID app",
-    "confirmLabel": "Get the eduID app",
+    "warning": "Login without the govID app is not allowed. You will not be able to log in to {{service}}.",
+    "warningTitle": "Get the govID app",
+    "confirmLabel": "Get the govID app",
     "cancelLabel": "I still refuse"
   },
   "subContent": {
     "warningTitle": "Please reconsider",
-    "warning": "The application has requested you login using your eduID app. If you login with a different method, this application will not receive your personal data.",
+    "warning": "The application has requested you login using your govID app. If you login with a different method, this application will not receive your personal data.",
     "confirmLabel": "Change login option anyway",
     "cancelLabel": "Did not know that"
   },
@@ -1720,7 +1720,7 @@ const en = {
         "useEuropean": "Use a European ID",
         "cantUse": "Contact the Service Desk",
         // Unused translation
-        "help": "If you can't use any of the these methods, please visit our <a href='https://eduid.nl/help' target='_blank' rel='noreferrer'>support pages</a>"
+        "help": "If you can't use any of the these methods, please visit our <a href='https://govid.nl/help' target='_blank' rel='noreferrer'>support pages</a>"
       },
       "bank": {
         "select": "Select your bank",
@@ -1731,7 +1731,7 @@ const en = {
     },
     "feedback": {
       "newInstitutionTitle": "was contacted successfully",
-      "newInstitutionInfo": "The following information has been added to your eduID and can now be shared.",
+      "newInstitutionInfo": "The following information has been added to your govID and can now be shared.",
       "validatedGivenName": "Verified given name",
       "validatedFamilyName": "Verified family name",
       // Unused translation

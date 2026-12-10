@@ -1,12 +1,12 @@
 Dear {{name}},
 
-Welcome to eduID! Your personal account for verifying your identity with educational and research institutions in the Netherlands.
+Welcome to govID! Your personal account for verifying your identity with educational and research institutions in the Netherlands.
 
-Do you want to log in to eduID even faster and more securely? Use the eduID app to log in without needing the one time password in your mail. Download the app via eduid.nl.
+Do you want to log in to govID even faster and more securely? Use the govID app to log in without needing the one time password in your mail. Download the app via govid.nl.
 
 Kind regards,
-Team eduID
+Team govID
 
-Note: you cannot reply to this email. Need help? Visit eduid.nl/support
+Note: you cannot reply to this email. Need help? Visit govid.nl/support
 
 {{> footer_en.txt}}

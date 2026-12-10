@@ -3,6 +3,7 @@ import I18n from "../locale/I18n";
 import "./Footer.scss"
 import {LanguageSelector} from "./LanguageSelector";
 import {Logo, LogoType} from "@surfnet/sds";
+import CustomLogoIcon from "../icons/govconext-logo.svg";
 
 export const Footer = () => {
 
@@ -25,7 +26,7 @@ export const Footer = () => {
                     <LanguageSelector/>
                     <div className="sds--branding">
                         <a href={I18n.t("footer.surfLink")} target="_blank"
-                           rel="noopener noreferrer">{<Logo label={""} position={LogoType.Bottom}/>}</a>
+                           rel="noopener noreferrer">{<Logo CustomLogo={CustomLogoIcon} label={""} position={LogoType.Bottom}/>}</a>
                     </div>
                 </div>
             </div>

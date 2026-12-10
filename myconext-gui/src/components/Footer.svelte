@@ -20,8 +20,8 @@
 
     let isEn = I18n.locale === "en";
     let helpUrl = isEn ? "/help_en/" : "/help/";
-    let privacyUrl = isEn ? "https://eduid.nl/privacy-policy/" : "https://eduid.nl/privacy/";
-    let termsUrl = isEn ? "https://eduid.nl/terms-of-use/" : "https://eduid.nl/gebruiksvoorwaarden/";
+    let privacyUrl = "https://govroam.nl/stichting-govroam/privacy/";
+    let termsUrl = "https://govroam.nl/aansluiten/voorwaarden/";
 
 </script>
 

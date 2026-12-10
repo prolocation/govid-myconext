@@ -1,5 +1,5 @@
 {{#hasServiceNames}}
-You have used your eduID account to access these applications:
+You have used your govID account to access these applications:
 {{#serviceNames}}
     -{{.}}
 {{/serviceNames}}
